@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-25T04:29:04Z",
+ "maj": "2026-11-30T13:59:05Z",
  "sources": "AniList (anilist.co) ; BnF, catalogue général (Licence Ouverte) ; Manga-News via data.gouv.fr (ODbL) ; couvertures : BnF, Open Library",
  "series": {
   "achille-talon": {
@@ -166,11 +166,11 @@
     "requete": "bib.title all \"ajax et sa bande\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -184,7 +184,7 @@
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
    "couvVersion": 4,
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "bnf": {
     "dernier": 4,
@@ -220,7 +220,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"alchimiste\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -265,11 +265,11 @@
     "accordIsbn": true,
     "requete": "bib.title all \"alia chasseuse de fantomes\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -353,9 +353,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"alix et huguette\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -509,9 +509,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"ana entremonde\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -683,11 +683,11 @@
     "requete": "bib.title all \"apo et kalypse\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -786,7 +786,7 @@
     "dernier": 22,
     "tomes": "1-8,10-22",
     "dateDernier": "2026-11",
-    "editeur": "Bayard jeunesse",
+    "editeur": "BD kids",
     "notices": 25,
     "autresEditeurs": [
      "Bayard",
@@ -820,9 +820,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"ariol\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -870,9 +870,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"armelle et mirko\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -892,9 +892,9 @@
     "requete": "bib.title all \"asterix le gaulois\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -942,9 +942,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"astrid bromure\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -1023,11 +1023,11 @@
     "accordIsbn": true,
     "requete": "bib.title all \"au chant des grenouilles\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -1320,8 +1320,8 @@
     "requete": "bib.title all \"aventures indispensables de mister goupil monsieur le chick\" and (bib.doctype=\"a\")",
     "titreBnf": "Les aventures indispensables de Mister Goupil & Monsieur Le Chick"
    },
-   "bnfVerifie": "2026-11-24",
-   "verifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
+   "verifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -1431,7 +1431,7 @@
   "bande-du-mile-end": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -1440,7 +1440,7 @@
     "requete": "bib.title all \"bande du mile end\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "isbn": "9782897771010",
@@ -1502,7 +1502,7 @@
   "bazar-bizarre": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -1524,7 +1524,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"bazar bizarre\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -1574,9 +1574,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"anatole latuile\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -1714,7 +1714,7 @@
   "bd-de-loup": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -1723,7 +1723,7 @@
     "requete": "bib.title all \"bd de loup\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "isbn": "9791039555500",
@@ -2225,11 +2225,11 @@
     "requete": "bib.title all \"belfort et lupin\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -2355,7 +2355,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"billie bang bang\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
@@ -2366,7 +2366,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvIsbn": "9782808203654,9782808210102,9782808210140"
   },
@@ -2733,9 +2733,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"boule et bill\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -2840,9 +2840,9 @@
     "requete": "bib.title all \"calvin and hobbes\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9780751508314",
    "couvFR": {
     "source": "Decitre",
@@ -2893,7 +2893,7 @@
     "dernier": 14,
     "tomes": "1-14",
     "dateDernier": "2026-03",
-    "editeur": "Hugo et Cie",
+    "editeur": "Bamboo édition",
     "notices": 20,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb48730808c",
@@ -2923,9 +2923,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"camomille et les chevaux\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -3128,7 +3128,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"cath son chat\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
@@ -3139,7 +3139,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvIsbn": "9782818908426,9782818921524,9782818924587"
   },
@@ -3612,9 +3612,9 @@
     "requete": "bib.title all \"choupisson\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782357961043,9782357961241",
    "couvFR": {
     "source": "Decitre",
@@ -3878,11 +3878,11 @@
     "accordIsbn": true,
     "requete": "bib.title all \"constance et les ombres\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -3968,11 +3968,11 @@
     "requete": "bib.title all \"crevette\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -4177,7 +4177,7 @@
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
    "couvVersion": 4,
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "bnf": {
     "dernier": null,
@@ -4185,7 +4185,7 @@
     "requete": "bib.title all \"detectives du cagibi\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782379620294",
    "couvFR": {
     "source": "Decitre",
@@ -4217,9 +4217,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"dina et le millimonde\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -4273,9 +4273,9 @@
     "requete": "bib.title all \"donjon antipodes\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "isbn": "9782413016854",
@@ -4523,11 +4523,11 @@
     "requete": "bib.title all \"eevi et les esprits du nord\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvIsbn": "9791040807063,9791040807056",
    "couvFR": {
@@ -4620,11 +4620,11 @@
     "accordIsbn": true,
     "requete": "bib.title all \"elsbeth\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -4938,7 +4938,7 @@
   "enquetes-de-lady-souris-jimmy-tigre": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -4947,7 +4947,7 @@
     "requete": "bib.title all \"enquetes de lady souris jimmy tigre\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 2,
@@ -5078,7 +5078,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"equinox\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
@@ -5089,7 +5089,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvIsbn": "9782382330678,9782382331033,9782382331842"
   },
@@ -5257,9 +5257,9 @@
     "requete": "bib.title all \"facteur de espace\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782923841892"
   },
   "famille-blaireau-renard-presente": {
@@ -5345,7 +5345,7 @@
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
    "couvVersion": 4,
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "bnf": {
     "dernier": null,
@@ -5353,7 +5353,7 @@
     "requete": "bib.title all \"famille vieillepierre\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782377313075",
    "couvFR": {
     "source": "Decitre",
@@ -5400,7 +5400,7 @@
   "filles-au-chocolat-bd": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -5438,7 +5438,7 @@
     "requete": "bib.title all \"filles au chocolat\" and (bib.doctype=\"a\")",
     "titreBnf": "Les filles au chocolat"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -5651,9 +5651,9 @@
     "requete": "bib.title all \"foot maniacs\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782350786476,9782818923801,9782818930847"
   },
   "foret-de-nenue": {
@@ -5778,9 +5778,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"foudroyants\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -5832,9 +5832,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"game over\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -5942,7 +5942,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"gardiens de fer\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
@@ -5953,7 +5953,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvIsbn": "9782344067130"
   },
@@ -5998,7 +5998,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"garfield\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
@@ -6009,7 +6009,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvIsbn": "9782205088830,9782205070514,9782205070842"
   },
@@ -6072,11 +6072,11 @@
     "requete": "bib.title all \"gargouilles les mondes caches\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -6144,11 +6144,11 @@
     "requete": "bib.title all \"gaston grognon\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvIsbn": "9782203228573,9782203252264",
    "couvFR": {
@@ -6166,11 +6166,11 @@
     "requete": "bib.title all \"gaston lagaffe\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -6483,9 +6483,9 @@
     "accordIsbn": true,
     "requete": "bib.title all \"idefix et les irreductibles\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -6498,7 +6498,7 @@
   "ile-de-minuit": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -6525,7 +6525,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"ile de minuit\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -6792,7 +6792,7 @@
   "je-suis-pas-petite": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -6801,7 +6801,7 @@
     "requete": "bib.title all \"je suis pas petite\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782849530573,9782849530870",
    "couvFR": {
     "source": "Decitre",
@@ -7141,9 +7141,9 @@
     "requete": "bib.title all \"kid paddle\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782800123394,9782800124599,9782800127828"
   },
   "kong-kong": {
@@ -7326,9 +7326,9 @@
     "requete": "bib.title all \"legendaires parodia\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782756073453,9782756095011,9782413010531"
   },
   "legendaires-resistance": {
@@ -7376,9 +7376,9 @@
     "requete": "bib.title all \"legendaires resistance\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782413040668,9782413044611,9782413076148"
   },
   "leonard": {
@@ -7482,9 +7482,9 @@
     "requete": "bib.title all \"leonarde\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782382331255,9782382332269"
   },
   "leonie-et-les-scarabees": {
@@ -7556,9 +7556,9 @@
     "requete": "bib.title all \"licorniers\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782749310091"
   },
   "lily-medialuna": {
@@ -7625,8 +7625,8 @@
     "requete": "bib.title all \"lison\" and (bib.doctype=\"a\")"
    },
    "couvVersion": 4,
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -7831,8 +7831,8 @@
     "requete": "bib.title all \"louca\" and (bib.doctype=\"a\")"
    },
    "couvVersion": 4,
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -7990,9 +7990,9 @@
     "requete": "bib.title all \"loup en slip\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782505067207,9782505070405,9782505071426"
   },
   "louve-boreale": {
@@ -8586,8 +8586,8 @@
     "requete": "bib.title all \"marla\" and (bib.doctype=\"a\")"
    },
    "couvVersion": 4,
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -8680,9 +8680,9 @@
     "requete": "bib.title all \"marsupilamis\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782808510059"
   },
   "max-et-lili": {
@@ -8904,8 +8904,8 @@
     "requete": "bib.title all \"mi mouche\" and (bib.doctype=\"a\")"
    },
    "couvVersion": 4,
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -9270,8 +9270,8 @@
     "accordIsbn": false
    },
    "couvVersion": 4,
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "isbn": "9782808503211",
@@ -9354,9 +9354,9 @@
     "requete": "bib.title all \"monde de charline\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9791041108138,9791041111695"
   },
   "monde-des-cancres": {
@@ -9397,7 +9397,7 @@
   "mondes-perdus": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -9431,7 +9431,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"mondes perdus\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -9444,10 +9444,10 @@
   "monsieur-blaireau-et-madame-renarde": {
    "bnf": {
     "dernier": 8,
-    "tomes": "1-5,7-8",
+    "tomes": "1-8",
     "dateDernier": "2026-10",
     "editeur": "Dargaud",
-    "notices": 7,
+    "notices": 8,
     "autresEditeurs": [
      "l'École des loisirs",
      "Éditions France loisirs"
@@ -9487,8 +9487,8 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "bnfVerifie": "2026-11-24",
-   "verifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "",
@@ -9538,14 +9538,14 @@
     "maj": "2026-11-24"
    },
    "liensVus": {},
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
    "bnf": {
     "dernier": 23,
     "tomes": "1-23",
     "dateDernier": "2026-09",
-    "editeur": "Mr Tan & Co",
+    "editeur": "Bayard jeunesse",
     "notices": 34,
     "autresEditeurs": [
      "Éditions France loisirs"
@@ -9815,7 +9815,7 @@
   },
   "ninn": {
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "liensVus": {},
    "couvFR": {
@@ -9825,7 +9825,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvVersion": 4,
    "bnf": {
     "dernier": 7,
@@ -9886,9 +9886,9 @@
    },
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -10413,7 +10413,7 @@
   "pecheur-et-la-salamandre": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -10440,7 +10440,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"pecheur et la salamandre\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -10495,8 +10495,8 @@
     "accordIsbn": false
    },
    "couvVersion": 4,
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "isbn": "9791034763160",
@@ -10506,9 +10506,9 @@
    "couvIsbn": "9791034763160"
   },
   "perdus-dans-le-futur": {
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "bnf": {
     "dernier": 3,
@@ -10862,7 +10862,7 @@
   "petits-mythos": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -10899,7 +10899,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"petits mythos\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -10920,8 +10920,8 @@
     "requete": "bib.title all \"petits tracas de theo lea\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
-   "verifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
+   "verifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 5,
@@ -10934,7 +10934,7 @@
   "philosophie-koala": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -10943,7 +10943,7 @@
     "requete": "bib.title all \"philosophie koala\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -10955,7 +10955,7 @@
   },
   "pico-bogue": {
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "liensVus": {},
    "couvFR": {
@@ -10965,7 +10965,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvVersion": 4,
    "bnf": {
     "dernier": 18,
@@ -11357,9 +11357,9 @@
   },
   "princesse-sara": {
    "couvVersion": 4,
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvFR": {
     "source": "Decitre",
@@ -11452,9 +11452,9 @@
     "requete": "bib.title all \"profs\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782350784540,9782818900369,9782818906996"
   },
   "quand-la-nuit-tombe": {
@@ -11468,8 +11468,8 @@
     "accordIsbn": false
    },
    "couvVersion": 4,
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "isbn": "9782413077657",
@@ -11983,9 +11983,9 @@
    },
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -12162,8 +12162,8 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "bnfVerifie": "2026-11-24",
-   "verifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "",
@@ -12244,7 +12244,7 @@
   "sentinelle-du-petit-peuple": {
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvVersion": 4,
    "liensVus": {},
    "bnf": {
@@ -12281,7 +12281,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"sentinelle du petit peuple\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -12580,11 +12580,11 @@
    "couvEssaiMN": "",
    "liensVus": {},
    "bnf": {
-    "dernier": 8,
-    "tomes": "1-8",
-    "dateDernier": "2025-12",
+    "dernier": 9,
+    "tomes": "1-9",
+    "dateDernier": "2026-11",
     "editeur": "Vents d'Ouest",
-    "notices": 8,
+    "notices": 9,
     "autresEditeurs": [
      "Éditions de Noyelles"
     ],
@@ -12616,8 +12616,8 @@
     "requete": "bib.title all \"sorceline\" and (bib.doctype=\"a\")"
    },
    "couvVersion": 4,
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -12671,8 +12671,8 @@
     "maj": "2026-11-24"
    },
    "liensVus": {},
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
    "bnf": {
     "dernier": 6,
@@ -13004,8 +13004,8 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "bnfVerifie": "2026-11-24",
-   "verifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "",
@@ -13184,8 +13184,8 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "bnfVerifie": "2026-11-24",
-   "verifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "",
@@ -13310,15 +13310,28 @@
    "couvIsbn": "9782355745249"
   },
   "tao-et-ses-monstres": {
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "bnf": {
-    "dernier": null,
-    "notices": 0,
-    "requete": "bib.title all \"tao et ses monstres\" and (bib.doctype=\"a\")",
-    "accordIsbn": false
+    "dernier": 1,
+    "tomes": "1",
+    "dateDernier": "2025-09",
+    "editeur": "le Lombard",
+    "notices": 1,
+    "autresEditeurs": [],
+    "ark1": "ark:/12148/cb486034086",
+    "isbn1": "9782808214698",
+    "candidatsCouv": [
+     {
+      "n": 1,
+      "ark": "ark:/12148/cb486034086",
+      "isbn": "9782808214698"
+     }
+    ],
+    "accordIsbn": true,
+    "requete": "bib.title all \"tao et ses monstres\" and (bib.doctype=\"a\")"
    },
    "couvVersion": 4,
    "liensVus": {},
@@ -13378,7 +13391,7 @@
   },
   "tchouks": {
    "couvVersion": 4,
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "bnf": {
     "dernier": null,
@@ -13386,7 +13399,7 @@
     "requete": "bib.title all \"tchouks\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
    "couvEssai": "2026-11-24",
    "couvIsbn": "9782369811985,9782369813941",
@@ -14141,7 +14154,7 @@
   },
   "toutou-detective": {
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "liensVus": {},
    "couvFR": {
@@ -14151,7 +14164,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvVersion": 4,
    "bnf": {
     "dernier": 3,
@@ -14184,9 +14197,9 @@
    },
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 2,
@@ -14333,7 +14346,7 @@
   },
   "triple-galop": {
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "liensVus": {},
    "couvFR": {
@@ -14343,7 +14356,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvVersion": 4,
    "bnf": {
     "dernier": 19,
@@ -14508,9 +14521,9 @@
    },
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 46,
@@ -14724,8 +14737,8 @@
     "requete": "bib.title all \"unico\" and (bib.doctype=\"a\")"
    },
    "couvVersion": 4,
-   "verifie": "2026-11-24",
-   "bnfVerifie": "2026-11-24",
+   "verifie": "2026-11-30",
+   "bnfVerifie": "2026-11-30",
    "couvFR": {
     "source": "Decitre",
     "tome": 3,
@@ -14736,9 +14749,9 @@
    "couvIsbn": "9782080489708"
   },
   "unico-l-eveil": {
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "bnf": {
@@ -14772,7 +14785,7 @@
   },
   "utopistes": {
    "couvVersion": 4,
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "bnf": {
     "dernier": 1,
@@ -14793,7 +14806,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"utopistes\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
    "couvEssai": "2026-11-24",
    "couvFR": {
@@ -14925,13 +14938,13 @@
   },
   "violette-tenebris": {
    "couvVersion": 4,
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
    "bnf": {
     "dernier": 2,
     "tomes": "1-2",
     "dateDernier": "2026-09",
-    "editeur": "Jungle",
+    "editeur": "Steinkis Groupe Jungle",
     "notices": 2,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb485878767",
@@ -14951,7 +14964,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"violette tenebris\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
    "couvEssai": "2026-11-24",
    "couvFR": {
@@ -15238,9 +15251,9 @@
    "couvIsbn": "9782747030700,9782747033893,9782747035408"
   },
   "zelie-et-micha": {
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "couvEssai": "2026-11-24",
    "bnf": {
     "dernier": null,
@@ -15353,9 +15366,9 @@
     "requete": "bib.title all \"zoo des animaux disparus\" and (bib.doctype=\"a\")"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-24",
+   "verifie": "2026-11-30",
    "liensVus": {},
-   "bnfVerifie": "2026-11-24",
+   "bnfVerifie": "2026-11-30",
    "couvIsbn": "9782818976302,9782818983379,9782818992029"
   }
  }
