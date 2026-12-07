@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T14:32:10Z",
+ "maj": "2026-12-07T15:46:15Z",
  "sources": "AniList (anilist.co) ; BnF, catalogue général (Licence Ouverte) ; Manga-News via data.gouv.fr (ODbL) ; couvertures : BnF, Open Library",
  "series": {
   "1629-ou-l-effrayante-histoire-des-naufrages-du-jakarta": {
@@ -717,9 +717,9 @@
   },
   "a-l-origine-des-contes": {
    "couvIsbn": "9782723473040",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -1062,7 +1062,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -1073,7 +1073,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9791026823384,9791026824084",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "absolute-superman": {
    "bnf": {
@@ -1095,10 +1095,10 @@
     "accordIsbn": true,
     "requete": "bib.title all \"absolute superman\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "liensVus": {},
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9791026823391",
    "couvFR": {
@@ -1737,7 +1737,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -1748,7 +1748,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782822236607",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "aldebaran-les-mondes-d-aldebaran-cycle-1": {
    "bnf": {
@@ -1869,7 +1869,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"algerie une guerre francaise\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvIsbn": "9782344028094,9782344038529,9782344046258",
@@ -1881,7 +1881,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "algues-vertes": {
@@ -2731,7 +2731,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -2742,7 +2742,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9791034765850,9791034770298,9782808505918",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "americana-ou-comment-j-ai-renonce-a-mon-reve-americain": {
    "bnf": {
@@ -3421,9 +3421,9 @@
   },
   "apres-arthur": {
    "couvIsbn": "9782808216326",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -3677,7 +3677,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -3688,7 +3688,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9791090939240",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "arthus-trivium": {
    "bnf": {
@@ -5101,9 +5101,9 @@
   },
   "banana-story": {
    "couvIsbn": "9782810206797",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -5509,9 +5509,9 @@
   },
   "batman-le-chevalier-noir-integrale": {
    "couvIsbn": "9791026818205",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -6570,7 +6570,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -6581,7 +6581,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782847899849,9782840552215,9782840553106",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "bea-wolf": {
    "bnf": {
@@ -6737,10 +6737,10 @@
     "requete": "bib.title all \"beaute noire le groupe prospero\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "liensVus": {},
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782344012376,9782344028063",
    "couvFR": {
@@ -6933,8 +6933,8 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-30",
-   "bnfVerifie": "2026-11-30",
+   "verifie": "2026-12-07",
+   "bnfVerifie": "2026-12-07",
    "bnf": {
     "dernier": null,
     "notices": 0,
@@ -6950,10 +6950,10 @@
     "requete": "bib.title all \"bertille bertille\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "liensVus": {},
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782818991879",
    "couvFR": {
@@ -7277,10 +7277,10 @@
     "accordIsbn": true,
     "requete": "bib.title all \"bienvenue chez les loud\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "liensVus": {},
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782017044697",
    "couvFR": {
@@ -7339,9 +7339,9 @@
   },
   "birdking": {
    "couvIsbn": "9782731693041,9782731696318",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -7512,7 +7512,7 @@
     "accordIsbn": false,
     "requete": "bib.title all \"black widow\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvIsbn": "9782809444131",
@@ -7523,7 +7523,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "blacksad": {
@@ -7587,7 +7587,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "isbn": "9782205202212",
@@ -7597,7 +7597,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782205202212",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "blake-et-mortimer": {
    "bnf": {
@@ -7606,10 +7606,10 @@
     "requete": "bib.title all \"blake et mortimer\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "liensVus": {},
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782870970027,9782870970041,9782870970089",
    "couvFR": {
@@ -8119,9 +8119,9 @@
   },
   "bordeterre": {
    "couvIsbn": "9782377318445,9791040806509",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -8480,10 +8480,10 @@
     "accordIsbn": true,
     "requete": "bib.title all \"brigade des cauchemars\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "liensVus": {},
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782822221603,9782822222655,9782822228343",
    "couvFR": {
@@ -8722,9 +8722,9 @@
   },
   "bug": {
    "couvIsbn": "9782203105782,9782203163614,9782203202283",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -9421,10 +9421,10 @@
     "accordIsbn": true,
     "requete": "bib.title all \"carthago\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "liensVus": {},
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782731617856,9782731621419,9782731672367",
    "couvFR": {
@@ -9482,8 +9482,8 @@
     "orphee": true,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
-   "bnfVerifie": "2026-11-25",
+   "verifie": "2026-12-07",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "bnf": {
     "dernier": null,
@@ -10486,9 +10486,9 @@
   },
   "charlotte-imperatrice": {
    "couvIsbn": "9782205077834,9782205079562,9782205203295",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -10746,7 +10746,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -10757,7 +10757,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782916207223",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "chateaux-bordeaux": {
    "bnf": {
@@ -10796,10 +10796,10 @@
     "accordIsbn": true,
     "requete": "bib.title all \"chateaux bordeaux\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "liensVus": {},
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782723472814,9782723484541,9782723488693",
    "couvFR": {
@@ -11208,10 +11208,10 @@
     "requete": "bib.title all \"choc\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "liensVus": {},
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782800157573,9782800161501,9791034738953",
    "couvFR": {
@@ -11837,9 +11837,9 @@
   },
   "cite-des-dames": {
    "couvIsbn": "9782205214079",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -12795,7 +12795,7 @@
     "dernier": 3,
     "tomes": "1-3",
     "dateDernier": "2025-10",
-    "editeur": "Gallimard bande dessinée",
+    "editeur": "Gallimard jeunesse",
     "notices": 4,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb454148932",
@@ -12827,7 +12827,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -12838,7 +12838,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782075076920,9782075150194,9782075211512",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "communardes": {
    "bnf": {
@@ -12847,10 +12847,10 @@
     "requete": "bib.title all \"communardes\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "liensVus": {},
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782749307534",
    "couvFR": {
@@ -13040,8 +13040,8 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-30",
-   "bnfVerifie": "2026-11-30",
+   "verifie": "2026-12-07",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "bnf": {
     "dernier": 4,
@@ -13405,10 +13405,10 @@
     "accordIsbn": true,
     "requete": "bib.title all \"contrapaso\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "liensVus": {},
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9791034731411",
    "couvFR": {
@@ -13524,9 +13524,9 @@
   },
   "corum": {
    "couvIsbn": "9782344034590",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -14288,9 +14288,9 @@
   },
   "cuisine-des-ogres": {
    "couvIsbn": "9782810202683,9782810208173",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -14521,9 +14521,9 @@
   },
   "dad": {
    "couvIsbn": "9782800163451,9782800164267,9782800167008",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -14603,7 +14603,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -14614,7 +14614,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782803676774,9782808203395",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "dali": {
    "bnf": {
@@ -15601,11 +15601,11 @@
      }
     ],
     "accordIsbn": true,
-    "requete": "bib.title all \"demain\" and bib.publisher all \"delcourt\" and (bib.doctype=\"a\")"
+    "requete": "bib.title all \"demain\" and bib.publisher any \"delcourt\" and (bib.doctype=\"a\")"
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -15616,7 +15616,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782413038832,9782413047551,9782413076117",
-   "bnfVerifie": "2026-11-25"
+   "bnfVerifie": "2026-12-07"
   },
   "demain-de-l-autre-cote": {
    "couvIsbn": "9782355747199",
@@ -15826,7 +15826,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -15837,7 +15837,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782818999806,9791041103270,9791041109333",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "dernier-atlas": {
    "couvIsbn": "9782800171166,9791034737642,9791034737932",
@@ -16563,7 +16563,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -16574,7 +16574,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782205058819,9782205059694",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "diner-de-noel": {
    "couvFR": {
@@ -16783,7 +16783,7 @@
     "requete": "bib.title all \"donjon antipodes\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvIsbn": "9782413016861,9782413042167,9782413078203",
@@ -16795,7 +16795,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "donjon-de-naheulbeuk": {
@@ -17283,9 +17283,9 @@
   },
   "eclepsis": {
    "couvIsbn": "9782205208368",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -17486,9 +17486,9 @@
   },
   "ekho-monde-miroir": {
    "couvIsbn": "9782302024366,9782302031555,9782302042469",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -17807,10 +17807,10 @@
     "accordIsbn": true,
     "requete": "bib.title all \"elliot au college\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "liensVus": {},
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9791034757787,9791034762972,9782808503334",
    "couvFR": {
@@ -17861,7 +17861,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"elric\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvIsbn": "9782723487047,9782723487054,9782723487061",
@@ -17873,7 +17873,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "emilie-voit-quelqu-un": {
@@ -18029,9 +18029,9 @@
      }
     ],
     "accordIsbn": true,
-    "requete": "bib.title all \"empires\" and bib.publisher all \"oxymore\" and (bib.doctype=\"a\")"
+    "requete": "bib.title all \"empires\" and bib.publisher any \"oxymore\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "couvIsbn": "9782385610562,9782385610685,9782385610937",
@@ -18043,7 +18043,7 @@
     "orphee": true,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "en-attendant-bojangles": {
@@ -18668,10 +18668,10 @@
     "accordIsbn": true,
     "requete": "bib.title all \"equinox\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "liensVus": {},
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782382330678,9782382331033,9782382331842",
    "couvFR": {
@@ -18690,7 +18690,7 @@
     "requete": "bib.title all \"ernestine\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvIsbn": "9782918645894",
@@ -18702,7 +18702,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "esclaves-oublies-de-tromelin": {
@@ -20733,7 +20733,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -20744,7 +20744,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782956016595,9782491374303,9782491374396",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "fraise-et-chocolat": {
    "bnf": {
@@ -20918,8 +20918,8 @@
     "maj": "2026-11-24"
    },
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
-   "bnfVerifie": "2026-11-30",
+   "verifie": "2026-12-07",
+   "bnfVerifie": "2026-12-07",
    "bnf": {
     "dernier": null,
     "notices": 0,
@@ -21229,7 +21229,7 @@
     "requete": "bib.title all \"garcons manques\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvIsbn": "9791038206816",
@@ -21241,7 +21241,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "garulfo": {
@@ -21305,7 +21305,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 17,
@@ -21316,7 +21316,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782800100920,9782800126975",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "gataca": {
    "bnf": {
@@ -23716,7 +23716,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "isbn": "9782756018027",
@@ -23726,7 +23726,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782756018027,9782756062013",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "happy-end": {
    "bnf": {
@@ -24033,7 +24033,7 @@
     "accordIsbn": true,
     "requete": "bib.title all \"heartstopper\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-24",
    "couvVersion": 4,
    "couvIsbn": "9782017108313,9782017108320,9782017114260",
@@ -24045,7 +24045,7 @@
     "orphee": true,
     "maj": "2026-11-24"
    },
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "helena": {
@@ -25040,7 +25040,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -25051,7 +25051,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782413079019",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "il-etait-une-fois-dans-l-est": {
    "bnf": {
@@ -26015,7 +26015,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -26026,7 +26026,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782803613960,9782803614110,9782803616312",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "irs-all-watcher": {
    "bnf": {
@@ -26422,7 +26422,7 @@
     "requete": "bib.title all \"jamais\" and (bib.doctype=\"a\")",
     "accordIsbn": false
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "couvIsbn": "9782818943816,9782818978276",
@@ -26434,7 +26434,7 @@
     "orphee": true,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "janardana": {
@@ -27148,9 +27148,9 @@
   },
   "jour-ou": {
    "couvIsbn": "9782818936023,9782818941638,9782818946831",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -27193,7 +27193,7 @@
      }
     ],
     "accordIsbn": true,
-    "requete": "bib.title all \"jour ou\" and bib.publisher all \"bamboo\" and (bib.doctype=\"a\")"
+    "requete": "bib.title all \"jour ou\" and bib.publisher any \"bamboo\" and (bib.doctype=\"a\")"
    }
   },
   "journal-d-anne-frank": {
@@ -28125,9 +28125,9 @@
   },
   "kid-paddle": {
    "couvIsbn": "9782800122540,9782800135199,9791034762668",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-24",
-   "bnfVerifie": "2026-11-30",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -31193,9 +31193,9 @@
      }
     ],
     "accordIsbn": true,
-    "requete": "bib.title all \"masques\" and bib.publisher all \"lombard\" and (bib.doctype=\"a\")"
+    "requete": "bib.title all \"masques\" and bib.publisher any \"lombard\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "couvIsbn": "9782808205795,9782808210768,9782808213059",
@@ -31207,7 +31207,7 @@
     "orphee": true,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "mata-hari": {
@@ -32171,8 +32171,8 @@
    "couvVersion": 4,
    "couvEssaiMN": "",
    "liensVus": {},
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "bnf": {
     "dernier": 3,
@@ -37060,7 +37060,7 @@
    },
    "couvEssai": "2026-11-24",
    "couvEssaiMN": "",
-   "verifie": "2026-11-30",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -37071,7 +37071,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782413078548,9782413078555,9782413087816",
-   "bnfVerifie": "2026-11-30"
+   "bnfVerifie": "2026-12-07"
   },
   "omniscients": {
    "couvIsbn": "9782803674961,9782803679775,9782808203609",
@@ -38132,9 +38132,9 @@
   },
   "palestine": {
    "couvIsbn": "9782908981230,9782908981261",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvFR": {
     "source": "Decitre",
@@ -38669,10 +38669,10 @@
     "accordIsbn": true,
     "requete": "bib.title all \"passe miroir\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "liensVus": {},
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvIsbn": "9782075163743",
    "couvFR": {
@@ -40920,9 +40920,9 @@
     "orphee": true,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "",
@@ -40958,7 +40958,7 @@
      }
     ],
     "accordIsbn": true,
-    "requete": "bib.title all \"pompiers\" and bib.publisher all \"bamboo\" and (bib.doctype=\"a\")"
+    "requete": "bib.title all \"pompiers\" and bib.publisher any \"bamboo\" and (bib.doctype=\"a\")"
    },
    "couvIsbn": "9782350781068"
   },
@@ -43022,7 +43022,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
@@ -43033,7 +43033,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782413044482,9782413077220,9782413084846",
-   "bnfVerifie": "2026-11-25"
+   "bnfVerifie": "2026-12-07"
   },
   "reines-de-sang-catherine-de-medicis-la-reine-maudite": {
    "couvFR": {
@@ -43771,8 +43771,8 @@
    "couvVersion": 4,
    "couvIsbn": "9782723482479,9782723492904",
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
-   "bnfVerifie": "2026-11-25",
+   "verifie": "2026-12-07",
+   "bnfVerifie": "2026-12-07",
    "bnf": {
     "dernier": null,
     "notices": 0,
@@ -44874,8 +44874,8 @@
    "couvEssaiMN": "",
    "couvEssai": "2026-11-25",
    "couvIsbn": "9791026828471,9791026827870,9791026823902",
-   "verifie": "2026-11-25",
-   "bnfVerifie": "2026-11-25",
+   "verifie": "2026-12-07",
+   "bnfVerifie": "2026-12-07",
    "bnf": {
     "dernier": 4,
     "tomes": "1-4",
@@ -46620,8 +46620,8 @@
    "couvVersion": 4,
    "couvEssaiMN": "",
    "liensVus": {},
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "bnf": {
     "dernier": 16,
@@ -47286,7 +47286,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvFR": {
     "source": "Open Library",
     "isbn": "9782298021806",
@@ -47296,7 +47296,7 @@
    "liensVus": {},
    "couvVersion": 4,
    "couvIsbn": "9782298021806",
-   "bnfVerifie": "2026-11-25"
+   "bnfVerifie": "2026-12-07"
   },
   "simpson-futurama": {
    "couvFR": {
@@ -48775,9 +48775,9 @@
     "orphee": true,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "",
@@ -48813,7 +48813,7 @@
      }
     ],
     "accordIsbn": true,
-    "requete": "bib.title all \"stern\" and bib.publisher all \"dargaud\" and (bib.doctype=\"a\")"
+    "requete": "bib.title all \"stern\" and bib.publisher any \"dargaud kana\" and (bib.doctype=\"a\")"
    },
    "couvIsbn": "9782205073171,9782205075960,9782205079265"
   },
@@ -49471,8 +49471,8 @@
    "couvEssaiMN": "",
    "couvEssai": "2026-11-25",
    "couvIsbn": "9782803637089,9782803672356,9782803673070",
-   "verifie": "2026-11-25",
-   "bnfVerifie": "2026-11-25",
+   "verifie": "2026-12-07",
+   "bnfVerifie": "2026-12-07",
    "bnf": {
     "dernier": 9,
     "tomes": "1-9",
@@ -49505,7 +49505,7 @@
      }
     ],
     "accordIsbn": true,
-    "requete": "bib.title all \"tango\" and bib.publisher all \"lombard\" and (bib.doctype=\"a\")"
+    "requete": "bib.title all \"tango\" and bib.publisher any \"lombard\" and (bib.doctype=\"a\")"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -50120,9 +50120,9 @@
     "orphee": true,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "",
@@ -50988,9 +50988,9 @@
     "orphee": true,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "",
@@ -51021,7 +51021,7 @@
      }
     ],
     "accordIsbn": true,
-    "requete": "bib.title all \"totem\" and bib.publisher all \"bande\" and (bib.doctype=\"a\")"
+    "requete": "bib.title all \"totem\" and bib.publisher any \"bande\" and (bib.doctype=\"a\")"
    },
    "couvIsbn": "9782408036812,9791036366123,9791036371004"
   },
@@ -56681,9 +56681,9 @@
      }
     ],
     "accordIsbn": true,
-    "requete": "bib.title all \"xiii\" and bib.publisher all \"dargaud\" and (bib.doctype=\"a\")"
+    "requete": "bib.title all \"xiii\" and bib.publisher any \"dargaud kana\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "couvIsbn": "9782871290001,9782871290018,9782871290087",
@@ -56695,7 +56695,7 @@
     "orphee": true,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "xiii-mystery": {

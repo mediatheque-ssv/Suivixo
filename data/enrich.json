@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T13:48:49Z",
+ "maj": "2026-12-07T14:21:09Z",
  "sources": "AniList (anilist.co) ; BnF, catalogue général (Licence Ouverte)",
  "series": {
   "10th-a-couper-le-souffle": {
@@ -106,10 +106,10 @@
     "vfProchain": 4,
     "pays": "JP",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 3,
     "tomes": "1-3",
@@ -144,7 +144,7 @@
     "mn": "https://www.manga-news.com/index.php/serie/13e-Piste-la",
     "maj": "2026-11-25"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.La_13e_piste_T01_-_Ki-oon_medium.webp"
@@ -358,14 +358,14 @@
     ],
     "requete": "bib.title all \"crocs toi\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/A-crocs-a-toi",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 3,
     "editeur": "Akata",
@@ -376,17 +376,17 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/A-crocs-a-toi",
     "couv": "https://www.manga-news.com/public/images/series/.a-crocs-a-toi-akata-1_medium.webp",
-    "vf": 4,
+    "vf": 5,
     "vfStatut": "En cours",
     "vo": 7,
     "voStatut": "En cours",
-    "vfDernier": 4,
-    "vfDernierDate": "2026-09-02",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 5,
+    "vfDernier": 5,
+    "vfDernierDate": "2026-12-02",
+    "vfProchainDate": "2027-03-03",
+    "vfProchain": 6,
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -451,8 +451,8 @@
     ],
     "requete": "bib.title all \"image de mona lisa\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -477,7 +477,7 @@
     "vfDernierDate": "2024-11-07",
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.imlage_de_mona_lisa_1_akata_medium.webp",
@@ -506,7 +506,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 14,
     "tomes": "1-14",
@@ -540,8 +540,8 @@
     ],
     "requete": "bib.title all \"sign of affection\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -560,13 +560,13 @@
     "couv": "https://www.manga-news.com/public/images/series/.A_sign_of_affection_1_akata_medium.webp",
     "vf": 14,
     "vfStatut": "En cours",
-    "vo": 14,
+    "vo": 15,
     "voStatut": "En cours",
     "vfDernier": 14,
     "vfDernierDate": "2026-09-10",
     "pays": "JP",
     "annee": 2019,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -745,7 +745,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.adieu-eri-crunchyroll_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "aether-dreams": {
@@ -767,14 +767,14 @@
     ],
     "requete": "bib.title all \"aether dreams\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
    "couvVersion": 4,
@@ -844,11 +844,11 @@
   },
   "agents-of-the-four-seasons-la-danse-du-printemps": {
    "bnf": {
-    "dernier": 3,
-    "tomes": "1-3",
-    "dateDernier": "2026-08",
+    "dernier": 4,
+    "tomes": "1-4",
+    "dateDernier": "2026-11",
     "editeur": "Éditions Akata",
-    "notices": 4,
+    "notices": 5,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb48742127d",
     "isbn1": "9782385313913",
@@ -876,9 +876,9 @@
     ],
     "requete": "bib.title all \"agents of the four seasons la danse du printemps\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 2,
     "editeur": "Akata",
@@ -887,7 +887,7 @@
     "couv": "https://www.manga-news.com/public/images/series/.Agents_of_the_Four_Seasons_-_T1_-_Akata_medium.webp",
     "manuel": true
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Agents_of_the_Four_Seasons_-_T1_-_Akata_medium.webp",
    "anilist": {
@@ -932,7 +932,7 @@
     "vfProchain": 5,
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {
     "mangaNews": "index.php/serie/Agents-of-the-Four-Seasons"
@@ -1060,14 +1060,14 @@
     ],
     "requete": "bib.title all \"alice au dela des etoiles\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Alice-au-dela-des-etoiles",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 1,
     "editeur": "Glénat",
@@ -1088,7 +1088,7 @@
     "vfProchain": 4,
     "pays": "JP",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -1600,7 +1600,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.alter-ego-glenat_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "amatsuki": {
@@ -1780,7 +1780,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 4,
     "tomes": "1-4",
@@ -1814,8 +1814,8 @@
     ],
     "requete": "bib.title all \"amour est au menu\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 4,
     "editeur": "Akata",
@@ -1834,7 +1834,7 @@
     "vfDernierDate": "2025-06-19",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -1854,7 +1854,7 @@
     "tomes": "1-13",
     "dateDernier": "2026-11",
     "editeur": "Glénat",
-    "notices": 13,
+    "notices": 14,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb473650937",
     "isbn1": "9782344058299",
@@ -1882,8 +1882,8 @@
     ],
     "requete": "bib.title all \"amour est dans le the\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 12,
     "editeur": "Glénat",
@@ -1904,7 +1904,7 @@
     "vfProchain": 14,
     "pays": "JP",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -2045,8 +2045,8 @@
     ],
     "requete": "bib.title all \"amulet\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Decitre",
@@ -2227,14 +2227,14 @@
     ],
     "auto": false
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": null,
     "notices": 0,
     "requete": "bib.title all \"animal crossing new horizons le journal de ile\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "mangaNews": {
     "tomes": 12,
@@ -2253,11 +2253,11 @@
     "voStatut": "En cours",
     "vfDernier": 12,
     "vfDernierDate": "2026-06-04",
-    "vfProchainDate": "2027-01-21",
+    "vfProchainDate": "2027-02-18",
     "vfProchain": 13,
     "pays": "JP",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvVersion": 4,
    "couvFR": {
@@ -2381,13 +2381,13 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.anne-maison-pignons-verts-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "antiheros": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -2447,8 +2447,8 @@
     ],
     "requete": "bib.title all \"ao ashi playmaker\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -2475,7 +2475,7 @@
     "vfProchain": 38,
     "pays": "JP",
     "annee": 2015,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -2497,7 +2497,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.aphorisme-sur-la-sagesse-dans-la-vie-kurokawa_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "appare-ranman": {
@@ -2549,7 +2549,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Appel_de_Cthulhu_ki-oon_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "apres-la-pluie": {
@@ -2735,7 +2735,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.argent-du-deshonneur-akata_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "aria-the-masterpiece": {
@@ -2941,7 +2941,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.arsene-lupin-gentlemen-cambrioleur-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "asadora": {
@@ -2967,7 +2967,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 9,
     "tomes": "1-9",
@@ -3001,8 +3001,8 @@
     ],
     "requete": "bib.title all \"asadora\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -3028,7 +3028,7 @@
     "vfDernierDate": "2025-06-06",
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {
     "mangaNews": "index.php/serie/Asadora"
@@ -3370,14 +3370,14 @@
     ],
     "requete": "bib.title all \"astro royale\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Astro-Royale",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 176832,
     "titre": "Astro Royale",
@@ -3419,7 +3419,7 @@
     "vfProchain": 6,
     "pays": "JP",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -3442,7 +3442,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.atchoum-naoki-urasawa-anthology-kana_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "atelier-des-fees": {
@@ -3527,17 +3527,22 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 16,
     "tomes": "1-16",
     "dateDernier": "2026-11",
     "editeur": "Pika édition",
-    "notices": 35,
+    "notices": 36,
     "autresEditeurs": [],
-    "ark1": "ark:/12148/cb47645542t",
-    "isbn1": "9782811698874",
+    "ark1": "ark:/12148/cb48784601d",
+    "isbn1": "9791043307751",
     "candidatsCouv": [
+     {
+      "n": 1,
+      "ark": "ark:/12148/cb48784601d",
+      "isbn": "9791043307751"
+     },
      {
       "n": 1,
       "ark": "ark:/12148/cb47645542t",
@@ -3552,17 +3557,12 @@
       "n": 1,
       "ark": "ark:/12148/cb454689773",
       "isbn": "9782811641344"
-     },
-     {
-      "n": 1,
-      "ark": "ark:/12148/cb45453117m",
-      "isbn": "9782811638771"
      }
     ],
     "requete": "bib.title all \"atelier des sorciers\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 15,
     "editeur": "Pika",
@@ -3581,7 +3581,7 @@
     "vfDernierDate": "2026-11-12",
     "pays": "JP",
     "annee": 2016,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -3869,14 +3869,14 @@
     ],
     "requete": "bib.title all \"au bout du chemin\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Au-bout-du-chemin2",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 166279,
     "titre": "Saihate ni Madou",
@@ -3917,7 +3917,7 @@
     "vfDernierDate": "2026-08-13",
     "pays": "JP",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -3940,7 +3940,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Au_chevet_dune_guerriere-1-ofelbe_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "au-coeur-de-fukushima": {
@@ -4026,7 +4026,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Au_creux_de_nos_mains_-_Nazca_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "aux-cotes-du-dieu-loup": {
@@ -4164,7 +4164,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.aventure-tom-sawyer-nobi-2021_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "ayashimon": {
@@ -5023,7 +5023,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.le-bateau-usine-akata_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "battle-game-in-5-seconds": {
@@ -5062,8 +5062,8 @@
     ],
     "requete": "bib.title all \"battle game in 5 seconds\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -5081,17 +5081,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Battle-Game-in-5-Seconds",
     "couv": "https://www.manga-news.com/public/images/series/.battle-game-5s-1-doki_medium.webp",
-    "vf": 26,
+    "vf": 27,
     "vfStatut": "En cours",
     "vo": 31,
     "voStatut": "En cours",
-    "vfDernier": 26,
-    "vfDernierDate": "2026-03-04",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 27,
+    "vfDernier": 27,
+    "vfDernierDate": "2026-12-02",
     "pays": "JP",
     "annee": 2015,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {
     "mangaNews": "index.php/serie/Battle-Game-in-5-Seconds",
@@ -5286,14 +5284,14 @@
     ],
     "requete": "bib.title all \"be blues\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Be-Blues",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 88867,
     "titre": "BE BLUES!: Ao ni Nare",
@@ -5334,7 +5332,7 @@
     "vfDernierDate": "2026-10-23",
     "pays": "JP",
     "annee": 2011,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -5465,13 +5463,13 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 43,
     "tomes": "1-12,14-28,30-36,38-43",
     "dateDernier": "2026-07",
     "editeur": "Glénat",
-    "notices": 56,
+    "notices": 57,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb485545731",
     "isbn1": "9782344067802",
@@ -5499,8 +5497,8 @@
     ],
     "requete": "bib.title all \"berserk\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -5528,7 +5526,7 @@
     "vfProchain": 8,
     "pays": "JP",
     "annee": 1990,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {
     "mangaNews": "index.php/serie/Berserk-2Ed",
@@ -5920,7 +5918,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 35,
     "tomes": "1-35",
@@ -5954,8 +5952,8 @@
     ],
     "requete": "bib.title all \"black butler\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "mangaNews": {
     "tomes": 35,
@@ -5976,7 +5974,7 @@
     "vfDernierDate": "2026-06-26",
     "pays": "JP",
     "annee": 2007,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvVersion": 4,
    "couvFR": {
@@ -6048,8 +6046,8 @@
     ],
     "requete": "bib.title all \"black clover\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 37,
     "editeur": "Crunchyroll - Editions",
@@ -6068,7 +6066,7 @@
     "vfDernierDate": "2026-11-18",
     "pays": "JP",
     "annee": 2014,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -6108,11 +6106,11 @@
    },
    "anilistVerifie": "2026-10-23",
    "bnf": {
-    "dernier": 15,
-    "tomes": "1-8,11-15",
-    "dateDernier": "2026-08",
+    "dernier": 16,
+    "tomes": "1-8,11-16",
+    "dateDernier": "2026-11",
     "editeur": "Pika édition",
-    "notices": 13,
+    "notices": 14,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb46514971b",
     "isbn1": "9782811651671",
@@ -6140,8 +6138,8 @@
     ],
     "requete": "bib.title all \"black shadow\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 14,
     "editeur": "Pika",
@@ -6163,7 +6161,7 @@
     "vfProchain": 17,
     "pays": "JP",
     "annee": 2017,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -6483,8 +6481,8 @@
     ],
     "requete": "bib.title all \"blitz\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 11,
     "editeur": "Iwa",
@@ -6501,7 +6499,7 @@
     "vfDernierDate": "2025-10-16",
     "pays": "FR",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -6851,8 +6849,8 @@
     ],
     "requete": "bib.title all \"blue box\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -6879,7 +6877,7 @@
     "vfProchain": 14,
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -6901,7 +6899,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Blue-Corner_Jiro-Taniguchi_2024_Pika_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "blue-flag": {
@@ -7016,7 +7014,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 35,
     "tomes": "1-25,27-35",
@@ -7052,8 +7050,8 @@
     ],
     "requete": "bib.title all \"blue lock\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -7070,17 +7068,17 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Blue-Lock",
     "couv": "https://www.manga-news.com/public/images/series/.blue-lock-1-pika_medium.webp",
-    "vf": 35,
+    "vf": 36,
     "vfStatut": "En cours",
     "vo": 41,
     "voStatut": "En cours",
-    "vfDernier": 35,
-    "vfDernierDate": "2026-10-28",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 36,
+    "vfDernier": 36,
+    "vfDernierDate": "2026-12-02",
+    "vfProchainDate": "2027-02-03",
+    "vfProchain": 37,
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.blue-lock-1-pika_medium.webp",
@@ -7109,7 +7107,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 18,
     "tomes": "1-18",
@@ -7143,8 +7141,8 @@
     ],
     "requete": "bib.title all \"blue period\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -7171,7 +7169,7 @@
     "vfProchain": 19,
     "pays": "JP",
     "annee": 2017,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -7193,7 +7191,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Blue-phobia-glenat_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "blue-spring-ride": {
@@ -7829,7 +7827,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 15,
     "tomes": "1-15",
@@ -7863,8 +7861,8 @@
     ],
     "requete": "bib.title all \"bride stories\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -7890,7 +7888,7 @@
     "vfDernierDate": "2025-04-17",
     "pays": "JP",
     "annee": 2009,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {
     "mangaNews": "index.php/serie/Bride-stories",
@@ -8082,7 +8080,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 13,
     "tomes": "1-13",
@@ -8116,8 +8114,8 @@
     ],
     "requete": "bib.title all \"cantine de minuit\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 14,
     "editeur": "Lézard Noir (le)",
@@ -8137,7 +8135,7 @@
     "vfDernierDate": "2026-11-04",
     "pays": "JP",
     "annee": 2006,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -8572,7 +8570,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 17,
     "tomes": "1-17",
@@ -8609,8 +8607,8 @@
     ],
     "requete": "bib.title all \"carnets de apothicaire\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 16,
     "editeur": "Ki-oon",
@@ -8629,7 +8627,7 @@
     "vfDernierDate": "2026-11-19",
     "pays": "JP",
     "annee": 2017,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -8961,14 +8959,14 @@
     ],
     "requete": "bib.title all \"cats and dragon\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Cats-and-Dragon",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 4,
     "editeur": "Doki Doki",
@@ -8990,7 +8988,7 @@
     "vfProchain": 7,
     "pays": "JP",
     "annee": 2016,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -9013,7 +9011,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Cerisiers-fleurissent-malgres-tout-kana_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "chacun-ses-gouts": {
@@ -9146,8 +9144,8 @@
     ],
     "requete": "bib.title all \"chainsaw man\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -9173,7 +9171,7 @@
     "vfDernierDate": "2026-10-14",
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {
     "mangaNews": "index.php/serie/Chainsaw-Man"
@@ -9222,12 +9220,14 @@
     "voStatut": "En cours",
     "vfDernier": 2,
     "vfDernierDate": "2026-06-03",
+    "vfProchainDate": "2027-04-07",
+    "vfProchain": 3,
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 2,
     "tomes": "1-2",
@@ -9252,7 +9252,7 @@
     "requete": "bib.title all \"chanson de lala\" and (bib.doctype=\"a\")"
    },
    "couvEssai": "2026-11-25",
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvVersion": 4,
    "couvFR": {
     "source": "Manga-News",
@@ -9279,10 +9279,10 @@
     "vfDernierDate": "2026-11-04",
     "pays": "FR",
     "annee": 2026,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-10-30",
-   "verifie": "2026-11-25",
+   "anilistVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 1,
     "tomes": "1",
@@ -9307,7 +9307,7 @@
     "mn": "https://www.manga-news.com/index.php/serie/Chants-du-Cygne-Noir-Les",
     "maj": "2026-11-25"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Chants-du-cygne-noir_t1_Rue-de-sevres_medium.webp",
    "couvVersion": 4
@@ -9530,8 +9530,8 @@
     ],
     "requete": "bib.title all \"chat malgre moi\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -9556,7 +9556,7 @@
     "vfDernierDate": "2026-06-03",
     "pays": "JP",
     "annee": 2015,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -9572,14 +9572,14 @@
     "couv": "https://www.manga-news.com/public/images/series/.Le_chat_m_ne_l_enqu_te_-_vol._01_-_Doki_Doki_medium.webp",
     "editeurDifferent": true
    },
-   "couvEssai": "2026-11-25",
+   "couvEssai": "2026-12-07",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Le_chat_m_ne_l_enqu_te_-_vol._01_-_Doki_Doki_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "chat-qui-rendait-l-homme-heureux": {
    "couvEssai": "2026-11-25",
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Chat-qui-rendait-lhomme-heureux-et-inversement-Le",
     "couv": "https://www.manga-news.com/public/images/series/.Chat_qui_rendait_lhomme_heureux_1_soleil_medium.webp",
@@ -9591,7 +9591,7 @@
     "vfDernierDate": "2026-09-10",
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "bnf": {
     "dernier": 14,
@@ -9653,9 +9653,9 @@
     "auto": true,
     "score": 0.806
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Chat_qui_rendait_lhomme_heureux_1_soleil_medium.webp",
    "mangaNews": {
     "tomes": 14,
@@ -9816,8 +9816,8 @@
     "notices": 0,
     "requete": "bib.title all \"chaventures de tai et mamie sue\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 6,
     "editeur": "nobi nobi!",
@@ -9838,7 +9838,7 @@
     "vfProchain": 7,
     "pays": "JP",
     "annee": 2017,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -9906,8 +9906,8 @@
     ],
     "requete": "bib.title all \"chaventures de tai mamie sue\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 6,
     "editeur": "nobi nobi!",
@@ -9929,7 +9929,7 @@
     "vfProchain": 7,
     "pays": "JP",
     "annee": 2017,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -9962,10 +9962,10 @@
     "vfDernierDate": "2026-11-05",
     "pays": "JP",
     "annee": 2019,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 3,
     "tomes": "1-3",
@@ -10005,7 +10005,7 @@
     "mn": "https://www.manga-news.com/index.php/serie/Chefs-doeuvres-de-Lovecraft-les",
     "maj": "2026-11-25"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.montagnes-halucinees-coffret-integrale-ki-oon_medium.webp",
    "couvVersion": 4
@@ -10849,8 +10849,8 @@
     ],
     "requete": "bib.title all \"chroniques de la mariee de bretagne\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -10877,7 +10877,7 @@
     "vfProchain": 7,
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Chroniques_de_la_mari_e_de_Bretagne_-_Tome_1_-_Kurokawa_medium.webp",
@@ -10909,8 +10909,8 @@
     ],
     "requete": "bib.title all \"chronoctis express\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -10934,7 +10934,7 @@
     "vfDernierDate": "2022-10-07",
     "pays": "FR",
     "annee": 2014,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {
     "mangaNews": "index.php/serie/Chronoctis-Express",
@@ -11123,7 +11123,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 5,
     "tomes": "1-5",
@@ -11160,8 +11160,8 @@
     ],
     "requete": "bib.title all \"classroom of the elite\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -11187,7 +11187,7 @@
     "vfDernierDate": "2026-02-27",
     "pays": "JP",
     "annee": 2016,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -11198,7 +11198,7 @@
    "mangaNews": null,
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "coco-l-ile-magique": {
@@ -11379,7 +11379,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Coffee-time-ki-oon_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "colere-nucleaire": {
@@ -11485,8 +11485,8 @@
     ],
     "requete": "bib.title all \"colocataires leur maniere\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -11511,7 +11511,7 @@
     "vfDernierDate": "2026-10-21",
     "pays": "JP",
     "annee": 2014,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -11621,7 +11621,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.comte-monte-cristo-kurokawa_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "confrerie-des-lions-blancs": {
@@ -11702,7 +11702,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Contes_fabuleux_de_la_nuit_-_Rue_de_Sevres_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "cooking-karine": {
@@ -12234,14 +12234,14 @@
     ],
     "requete": "bib.title all \"crows\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Crows",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 35651,
     "titre": "CROWS",
@@ -12282,7 +12282,7 @@
     "vfProchain": 9,
     "pays": "JP",
     "annee": 1990,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -12325,8 +12325,8 @@
     ],
     "requete": "bib.title all \"cuisine du tengu\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 4,
     "editeur": "Lézard Noir (le)",
@@ -12347,7 +12347,7 @@
     "vfProchain": 5,
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -12393,14 +12393,14 @@
     ],
     "requete": "bib.title all \"cursed princess club\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Cursed-Princess-Club",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 4,
     "editeur": "Hugo Publishing",
@@ -12413,7 +12413,7 @@
     "lu": false,
     "vfDernierDate": "2025-11-13",
     "couv": "https://www.manga-news.com/public/images/series/.Cursed_Princess_Club_-_Hugo_Publishing_medium.webp",
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -12443,7 +12443,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 29,
     "tomes": "1-29",
@@ -12477,8 +12477,8 @@
     ],
     "requete": "bib.title all \"gray man\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -12504,7 +12504,7 @@
     "vfDernierDate": "2026-07-01",
     "pays": "JP",
     "annee": 2004,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {
     "mangaNews": "index.php/serie/DGray-man",
@@ -12627,13 +12627,13 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
-    "dernier": 23,
-    "tomes": "1-23",
-    "dateDernier": "2026-07",
+    "dernier": 24,
+    "tomes": "1-24",
+    "dateDernier": "2026-11",
     "editeur": "Crunchyroll",
-    "notices": 31,
+    "notices": 32,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb473428203",
     "isbn1": "9782820347220",
@@ -12661,8 +12661,8 @@
     ],
     "requete": "bib.title all \"dandadan\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -12687,7 +12687,7 @@
     "vfDernierDate": "2026-11-18",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -12799,9 +12799,9 @@
     "couv": "https://www.manga-news.com/public/images/series/.Dans_la_prison-lezard_medium.webp",
     "editeurDifferent": true
    },
-   "couvEssai": "2026-11-25",
+   "couvEssai": "2026-12-07",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Dans_la_prison-lezard_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "dans-le-premier-train-du-matin": {
@@ -12909,8 +12909,8 @@
     ],
     "requete": "bib.title all \"dark souls redemption\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -12935,7 +12935,7 @@
     "vfDernierDate": "2026-06-04",
     "pays": "FR",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Dark_Souls_Redemption_T01_-_Mana_Books_medium.webp",
@@ -12957,7 +12957,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.daru-chan-lezard_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "darwin-s-game": {
@@ -13073,7 +13073,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 10,
     "tomes": "1-10",
@@ -13107,8 +13107,8 @@
     ],
     "requete": "bib.title all \"darwin incident\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -13135,7 +13135,7 @@
     "vfProchain": 11,
     "pays": "JP",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -13144,7 +13144,7 @@
   "de-rouille-et-de-carats": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -13307,8 +13307,8 @@
     ],
     "requete": "bib.title all \"death note black edition\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "mangaNews": null,
    "couvVersion": 4,
@@ -13321,7 +13321,7 @@
     "voStatut": "Terminé",
     "pays": "JP",
     "annee": 2006,
-    "verifie": "2026-11-25",
+    "verifie": "2026-12-07",
     "lien": "https://www.manga-news.com/index.php/manga/Death-Note-Black-Edition/vol-1",
     "edition": true
    },
@@ -13336,9 +13336,9 @@
    }
   },
   "decheance-d-un-homme": {
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
-   "couvEssai": "2026-11-25",
+   "couvEssai": "2026-12-07",
    "mangaNews": {
     "tomes": 3,
     "editeur": "Delcourt / Tonkam",
@@ -13373,7 +13373,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 12,
     "tomes": "1-12",
@@ -13407,8 +13407,8 @@
     ],
     "requete": "bib.title all \"deep 3\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
@@ -13435,7 +13435,7 @@
     "vfProchain": 13,
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "liensVus": {},
    "couvVersion": 4,
@@ -13462,7 +13462,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 10,
     "tomes": "1-10",
@@ -13496,8 +13496,8 @@
     ],
     "requete": "bib.title all \"deep sea aquarium magmell\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "mangaNews": {
     "tomes": 10,
@@ -13517,7 +13517,7 @@
     "vfDernierDate": "2026-03-20",
     "pays": "JP",
     "annee": 2017,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvVersion": 4,
    "couvFR": {
@@ -13876,14 +13876,14 @@
     ],
     "requete": "bib.title all \"dernier ecrivain\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Dernier-ecrivain-Le",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 1,
     "editeur": "Glénat",
@@ -13904,7 +13904,7 @@
     "vfProchain": 4,
     "pays": "JP",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -13927,7 +13927,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.desatreuse-aventure_des_jumeaux_Stevenson_delcourt_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "desert-9": {
@@ -14039,10 +14039,10 @@
     ],
     "requete": "bib.title all \"destin de la princesse sirene\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
-   "anilistVerifie": "2026-10-27",
+   "verifie": "2026-12-07",
+   "anilistVerifie": "2026-12-07",
    "couvVersion": 4,
    "couvEssaiMN": "",
    "liensVus": {},
@@ -14090,8 +14090,8 @@
     ],
     "requete": "bib.title all \"detective conan\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 104,
     "editeur": "Kana",
@@ -14111,7 +14111,7 @@
     "vfDernierDate": "2026-09-04",
     "pays": "JP",
     "annee": 1994,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -14210,7 +14210,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.deux-ans-de-vacances-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "developpeurs": {
@@ -14242,14 +14242,14 @@
     ],
     "requete": "bib.title all \"developpeurs\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": null,
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -14272,16 +14272,16 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Devenir_enfin_moi-m_me_-_Glenat_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "diable-s-habille-en-papa": {
    "bnf": {
-    "dernier": 2,
-    "tomes": "2",
-    "dateDernier": "2026-09",
+    "dernier": 3,
+    "tomes": "2-3",
+    "dateDernier": "2026-12",
     "editeur": "Mana books",
-    "notices": 1,
+    "notices": 2,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb48839391q",
     "isbn1": "9791035509040",
@@ -14290,18 +14290,23 @@
       "n": 2,
       "ark": "ark:/12148/cb48839391q",
       "isbn": "9791035509040"
+     },
+     {
+      "n": 3,
+      "ark": "ark:/12148/cb48872961k",
+      "isbn": "9791035509279"
      }
     ],
     "requete": "bib.title all \"diable habille en papa\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Diable-shabille-en-papa-Le",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 1,
     "editeur": "Mana Books",
@@ -14312,17 +14317,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Diable-shabille-en-papa-Le",
     "couv": "https://www.manga-news.com/public/images/series/.Le_diable_s_habille_en_papa_T01_-_Mana_medium.webp",
-    "vf": 3,
+    "vf": 4,
     "vfStatut": "En cours",
     "vo": 4,
     "voStatut": "En cours",
-    "vfDernier": 3,
-    "vfDernierDate": "2026-10-01",
-    "vfProchainDate": "2026-12-03",
-    "vfProchain": 4,
+    "vfDernier": 4,
+    "vfDernierDate": "2026-12-03",
     "pays": "JP",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -14515,7 +14518,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 3,
     "tomes": "1-3",
@@ -14544,8 +14547,8 @@
     ],
     "requete": "bib.title all \"dog signal\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 4,
     "editeur": "Soleil",
@@ -14565,7 +14568,7 @@
     "vfDernierDate": "2026-06-04",
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -14882,7 +14885,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.dracula-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "dragon-ball-sd": {
@@ -14911,7 +14914,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 12,
     "tomes": "11-12",
@@ -14935,8 +14938,8 @@
     ],
     "requete": "bib.title all \"dragon ball sd\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 11,
     "editeur": "Glénat",
@@ -14950,13 +14953,13 @@
     "couv": "https://www.manga-news.com/public/images/series/.dragon-ball-sd-1-glenat_medium.webp",
     "vf": 12,
     "vfStatut": "En cours",
-    "vo": 12,
+    "vo": 13,
     "voStatut": "En cours",
     "vfDernier": 12,
     "vfDernierDate": "2026-10-07",
     "pays": "JP",
     "annee": 2013,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -14994,7 +14997,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 24,
     "tomes": "1-24",
@@ -15028,8 +15031,8 @@
     ],
     "requete": "bib.title all \"dragon ball super\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 24,
     "editeur": "Glénat",
@@ -15049,7 +15052,7 @@
     "vfDernierDate": "2025-11-19",
     "pays": "JP",
     "annee": 2015,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -15188,8 +15191,8 @@
     ],
     "requete": "bib.title all \"dreamaker\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 2,
     "editeur": "Ki-oon",
@@ -15206,7 +15209,7 @@
     "vfDernierDate": "2023-11-02",
     "pays": "FR",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -15254,8 +15257,8 @@
     ],
     "requete": "bib.title all \"dreamland\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 24,
     "editeur": "Pika",
@@ -15275,7 +15278,7 @@
     "vfDernierDate": "2026-10-28",
     "pays": "FR",
     "annee": 2006,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -15771,11 +15774,11 @@
     "vfDernierDate": "2023-07-20",
     "pays": "FR",
     "annee": 2010,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.ekeko-edition-salamao_medium.webp",
-   "verifie": "2026-11-25",
-   "anilistVerifie": "2026-10-27",
+   "verifie": "2026-12-07",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 3,
     "tomes": "3",
@@ -15799,7 +15802,7 @@
     ],
     "requete": "bib.title all \"ekeko\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {
     "mangaNews": "index.php/serie/Ekeko"
    },
@@ -15836,7 +15839,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 11,
     "tomes": "1-11",
@@ -15870,8 +15873,8 @@
     ],
     "requete": "bib.title all \"elden ring le chemin vers arbre monde\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 9,
     "editeur": "Mana Books",
@@ -15892,7 +15895,7 @@
     "vfProchain": 12,
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -15920,7 +15923,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.elegie-en-rouge-cornelius_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "elle": {
@@ -15939,7 +15942,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Elle-pika-graphic_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "en-pays-lointain": {
@@ -15958,7 +15961,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.En-pays-lointain_nobinobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "en-proie-au-silence": {
@@ -16086,8 +16089,8 @@
     ],
     "requete": "bib.title all \"en scene\" and bib.publisher any \"kurokawa\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 28,
     "editeur": "Kurokawa",
@@ -16107,7 +16110,7 @@
     "vfDernierDate": "2026-11-12",
     "pays": "JP",
     "annee": 2014,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -16156,14 +16159,14 @@
     ],
     "requete": "bib.title all \"en selle sakamichi\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Pedaleur-ne",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 53627,
     "titre": "Yowamushi Pedal",
@@ -16198,7 +16201,7 @@
     "couv": "https://www.manga-news.com/public/images/series/.en-selle-sakamichi-1-kurokawa_medium.webp",
     "vf": 16,
     "vfStatut": "En cours",
-    "vo": 102,
+    "vo": 103,
     "voStatut": "En cours",
     "vfDernier": 16,
     "vfDernierDate": "2026-10-08",
@@ -16206,9 +16209,9 @@
     "vfProchain": 17,
     "pays": "JP",
     "annee": 2008,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.en-selle-sakamichi-1-kurokawa_medium.webp"
@@ -16229,7 +16232,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.enemigo-casterman_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "enfant-des-abysses": {
@@ -16263,14 +16266,14 @@
     ],
     "requete": "bib.title all \"enfant des abysses\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
    "couvVersion": 4,
@@ -16307,8 +16310,8 @@
     ],
     "requete": "bib.title all \"enfant du dragon fantome\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 6,
     "editeur": "Komikku Editions",
@@ -16328,7 +16331,7 @@
     "vfDernierDate": "2025-10-30",
     "pays": "JP",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -16557,8 +16560,8 @@
     ],
     "requete": "bib.title all \"enfants de gorre\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 4,
     "editeur": "Mahô Editions",
@@ -16576,7 +16579,7 @@
     "vfProchain": 4,
     "pays": "FR",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -17047,7 +17050,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.errances-emanon-Ki-oon_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "escale-a-yokohama": {
@@ -17202,7 +17205,7 @@
   "etrange-boutique-de-monsieur-nekomata": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -17282,7 +17285,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.etranger-de-la-plage-idp_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "eyeshield-21": {
@@ -17580,14 +17583,14 @@
     ],
     "requete": "bib.title all \"fall in love false angels\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Koiseyo-Mayakashi-Tenshi-domo",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 164263,
     "titre": "Fall in Love, You False Angels",
@@ -17620,19 +17623,19 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Koiseyo-Mayakashi-Tenshi-domo",
     "couv": "https://www.manga-news.com/public/images/series/.Fall_in_Love__False_Angels_T01_-_Pika_medium.webp",
-    "vf": 4,
+    "vf": 5,
     "vfStatut": "En cours",
     "vo": 7,
     "voStatut": "En cours",
-    "vfDernier": 4,
-    "vfDernierDate": "2026-10-07",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 5,
+    "vfDernier": 5,
+    "vfDernierDate": "2026-12-02",
+    "vfProchainDate": "2027-04-21",
+    "vfProchain": 6,
     "pays": "JP",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Fall_in_Love__False_Angels_T01_-_Pika_medium.webp"
@@ -17706,7 +17709,7 @@
   },
   "fantome-de-l-opera": {
    "anilist": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 5,
     "tomes": "5",
@@ -17727,8 +17730,8 @@
     ],
     "requete": "bib.title all \"fantome de opera\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "couvFR": {
@@ -17877,9 +17880,9 @@
     ],
     "requete": "bib.title all \"fiancee du clan kyougane\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 1,
     "editeur": "Ki-oon",
@@ -17898,7 +17901,7 @@
     "vfDernierDate": "2026-11-05",
     "pays": "JP",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "couvVersion": 4,
@@ -17926,7 +17929,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.fillette-drapeau-blanc-akata_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "fin-du-monde-avec-mon-shiba-inu": {
@@ -17960,14 +17963,14 @@
     ],
     "requete": "bib.title all \"fin du monde avec mon shiba inu\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Fin-du-monde-avec-mon-Shiba-Inu-la",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 105658,
     "titre": "Doomsday with My Dog",
@@ -18009,9 +18012,9 @@
     "vfDernierDate": "2026-03-20",
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.fin-du-monde-shiba-inu-1_meian_medium.webp"
@@ -18131,7 +18134,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 14,
     "tomes": "1-14",
@@ -18165,8 +18168,8 @@
     ],
     "requete": "bib.title all \"flying witch\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 13,
     "editeur": "nobi nobi!",
@@ -18186,7 +18189,7 @@
     "vfDernierDate": "2026-10-21",
     "pays": "JP",
     "annee": 2012,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -18533,7 +18536,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Fragments_d_histoires_troublantes_-_Kbooks_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "frieren": {
@@ -18560,7 +18563,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 15,
     "tomes": "1-15",
@@ -18594,8 +18597,8 @@
     ],
     "requete": "bib.title all \"frieren\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 15,
     "editeur": "Ki-oon",
@@ -18613,7 +18616,7 @@
     "vfDernierDate": "2026-06-04",
     "pays": "JP",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -18926,7 +18929,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.furari-jiro-taniguchi-casterman_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "galaxias": {
@@ -18958,14 +18961,14 @@
     ],
     "requete": "bib.title all \"galaxias\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Galaxias",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 179484,
     "titre": "GALAXIAS",
@@ -19000,19 +19003,19 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Galaxias",
     "couv": "https://www.manga-news.com/public/images/series/.galaxias-pika-1_medium.webp",
-    "vf": 2,
+    "vf": 3,
     "vfStatut": "En cours",
     "vo": 4,
     "voStatut": "En cours",
-    "vfDernier": 2,
-    "vfDernierDate": "2026-09-02",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 3,
+    "vfDernier": 3,
+    "vfDernierDate": "2026-12-02",
+    "vfProchainDate": "2027-03-24",
+    "vfProchain": 4,
     "pays": "JP",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.galaxias-pika-1_medium.webp",
    "couvVersion": 4
@@ -19275,9 +19278,9 @@
     "couv": "https://www.manga-news.com/public/images/series/.Le_Gar_on_et_le_Dragon_-_Doki_Doki_medium.webp",
     "editeurDifferent": true
    },
-   "couvEssai": "2026-11-25",
+   "couvEssai": "2026-12-07",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Le_Gar_on_et_le_Dragon_-_Doki_Doki_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "gardiens-du-louvre": {
@@ -19296,7 +19299,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/gardiens-du-louvre.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "gen-d-hiroshima": {
@@ -19418,7 +19421,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 13,
     "tomes": "1-13",
@@ -19452,8 +19455,8 @@
     ],
     "requete": "bib.title all \"geobreeders\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 13,
     "editeur": "Doki Doki",
@@ -19473,7 +19476,7 @@
     "vfDernierDate": "2009-08-19",
     "pays": "JP",
     "annee": 1995,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -19504,7 +19507,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.globule-une-vie-de-lapin-soleil_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "goal-masters": {
@@ -19545,8 +19548,8 @@
     ],
     "requete": "bib.title all \"goal masters\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 9,
     "editeur": "Milan",
@@ -19566,7 +19569,7 @@
     "vfDernierDate": "2008-11-06",
     "pays": "KR",
     "annee": 1999,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -19597,7 +19600,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.gogo_monster_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "goldfish": {
@@ -19674,9 +19677,9 @@
     "couv": "https://www.manga-news.com/public/images/series/.Goldorak-1-blackbox_medium.webp",
     "editeurDifferent": true
    },
-   "couvEssai": "2026-11-25",
+   "couvEssai": "2026-12-07",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Goldorak-1-blackbox_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "goodnight-i-love-you": {
@@ -19763,7 +19766,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.gourmet-solitaire-sakka-casterman_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "gout-des-retrouvailles": {
@@ -19927,7 +19930,7 @@
   "grand-migrateur": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -20058,8 +20061,8 @@
     ],
     "requete": "bib.title all \"green mechanic\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 9,
     "editeur": "Ki-oon",
@@ -20078,7 +20081,7 @@
     "vfProchain": 10,
     "pays": "FR",
     "annee": 2017,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -20202,7 +20205,7 @@
    "liensVus": {}
   },
   "grossesse-de-m-hiyama": {
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvFR": {
     "source": "Manga-News",
@@ -20573,14 +20576,14 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": null,
     "notices": 0,
     "requete": "bib.title all \"hachi maruru chats des rues\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 6,
     "editeur": "Doki Doki",
@@ -20600,7 +20603,7 @@
     "vfDernierDate": "2025-12-02",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -20686,14 +20689,14 @@
   },
   "haikyu-les-as-du-volley-smash-edition": {
    "anilist": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": null,
     "notices": 0,
     "requete": "bib.title all \"haikyu les as du volley smash edition\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "couvEssaiMN": "",
@@ -20701,7 +20704,7 @@
   },
   "hajime-teddy-riner-l-ascension-d-une-legende": {
    "anilist": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 2,
     "tomes": "1-2",
@@ -20725,8 +20728,8 @@
     ],
     "requete": "bib.title all \"hajime teddy riner ascension une legende\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": null,
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -20740,7 +20743,7 @@
   },
   "hamster-et-boule-de-gomme": {
    "anilist": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 2,
     "tomes": "2",
@@ -20759,8 +20762,8 @@
     ],
     "requete": "bib.title all \"hamster et boule de gomme\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 2,
     "editeur": "Doki Doki",
@@ -20780,7 +20783,7 @@
     "vfDernierDate": "2025-06-04",
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -20794,11 +20797,11 @@
   },
   "harem-de-l-imperatrice": {
    "bnf": {
-    "dernier": 4,
-    "tomes": "1-4",
-    "dateDernier": "2026-09",
+    "dernier": 5,
+    "tomes": "1-5",
+    "dateDernier": "2026-12",
     "editeur": "Pika",
-    "notices": 5,
+    "notices": 6,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb48642272b",
     "isbn1": "9782811689230",
@@ -20826,14 +20829,14 @@
     ],
     "requete": "bib.title all \"harem de imperatrice\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Harem-de-limperatrice-Le",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 3,
     "editeur": "Pika",
@@ -20846,7 +20849,7 @@
     "lu": false,
     "vfDernierDate": "2026-11-18",
     "couv": "https://www.manga-news.com/public/images/series/.Le_harem_de_l_imp_ratrice_T01_-_Pika_medium.webp",
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -20887,14 +20890,14 @@
     ],
     "requete": "bib.title all \"heartstopper\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
    "couvVersion": 4,
@@ -20921,10 +20924,10 @@
     "vfProchain": 3,
     "pays": "JP",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 2,
     "tomes": "1-2",
@@ -20954,7 +20957,7 @@
     "mn": "https://www.manga-news.com/index.php/serie/Heritiere-du-dragon-L",
     "maj": "2026-11-25"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.L_H_riti_re_du_dragon_-_Tome_01_-_Glenat_medium.webp",
    "couvVersion": 4
@@ -21053,14 +21056,14 @@
     ],
     "requete": "bib.title all \"hero organization\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Hero-Organization",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 180739,
     "titre": "Hero Organization",
@@ -21106,9 +21109,9 @@
     "vfProchain": 4,
     "pays": "JP",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Hero_Organization_-_Tome_01_-_Glenat_medium.webp",
    "couvVersion": 4
@@ -21147,14 +21150,14 @@
     ],
     "requete": "bib.title all \"heterogenia linguistico\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Heterogenia-Linguistico-Etude-linguistique-des-especes-fantastiques",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 101551,
     "titre": "Heterogenia Linguistico",
@@ -21197,9 +21200,9 @@
     "vfDernierDate": "2026-08-19",
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Heterogenia_1_nobi_medium.webp"
@@ -21220,7 +21223,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Hideout-01-shogakukan_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "hikari-reve-de-star": {
@@ -21479,8 +21482,8 @@
     ],
     "requete": "bib.title all \"hip hop\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 3,
     "editeur": "Milan",
@@ -21500,7 +21503,7 @@
     "vfDernierDate": "2007-11-08",
     "pays": "KR",
     "annee": 1998,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -21575,8 +21578,8 @@
     ],
     "requete": "bib.title all \"hirayasumi\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 9,
     "editeur": "Lézard Noir (le)",
@@ -21595,7 +21598,7 @@
     "vfDernierDate": "2026-08-26",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -21726,8 +21729,8 @@
     ],
     "requete": "bib.title all \"histoire en manga\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 12,
     "editeur": "Bayard Jeunesse",
@@ -21747,7 +21750,7 @@
     "vfDernierDate": "2024-03-13",
     "pays": "JP",
     "annee": 2016,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -21781,10 +21784,10 @@
     "vfDernierDate": "2025-10-03",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 1,
     "tomes": "1",
@@ -21809,7 +21812,7 @@
     "mn": "https://www.manga-news.com/index.php/serie/Homme-inivsible-et-sa-future-epouse-l",
     "maj": "2026-11-25"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.L_Homme_invisible_et_sa_future__pouse_T01_-_Noeve_medium.webp"
@@ -21830,12 +21833,12 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.homme_marche_2ed_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "horseland": {
    "anilist": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 9,
     "tomes": "1-9",
@@ -21869,8 +21872,8 @@
     ],
     "requete": "bib.title all \"horseland\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "couvFR": {
@@ -21909,7 +21912,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 38,
     "tomes": "1-5,7,9-11,13-38",
@@ -21943,8 +21946,8 @@
     ],
     "requete": "bib.title all \"hunter hunter\" and bib.publisher any \"dargaud kana\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 38,
     "editeur": "Kana",
@@ -21956,17 +21959,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Hunter-X-hunter",
     "couv": "https://www.manga-news.com/public/images/series/.Hunter-X-Hunter-t1-kana_medium.webp",
-    "vf": 38,
+    "vf": 39,
     "vfStatut": "En cours",
     "vo": 39,
     "voStatut": "En cours",
-    "vfDernier": 38,
-    "vfDernierDate": "2025-07-04",
-    "vfProchainDate": "2026-12-04",
-    "vfProchain": 39,
+    "vfDernier": 39,
+    "vfDernierDate": "2026-12-04",
     "pays": "JP",
     "annee": 1998,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -21997,7 +21998,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.icare_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "ice-age-chronicle-of-the-earth": {
@@ -22116,14 +22117,14 @@
     ],
     "requete": "bib.title all \"ichi the witch\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Ichi-the-Witch",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 180752,
     "titre": "Ichi the Witch",
@@ -22161,7 +22162,7 @@
     "couv": "https://www.manga-news.com/public/images/series/.Ichi_the_Witch_T01_-_Ki-oon_medium.webp",
     "vf": 5,
     "vfStatut": "En cours",
-    "vo": 10,
+    "vo": 11,
     "voStatut": "En cours",
     "vfDernier": 5,
     "vfDernierDate": "2026-09-03",
@@ -22169,9 +22170,9 @@
     "vfProchain": 6,
     "pays": "JP",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Ichi_the_Witch_T01_-_Ki-oon_medium.webp",
    "couvVersion": 4
@@ -22234,8 +22235,8 @@
     ],
     "requete": "bib.title all \"ichiko et niko\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 14,
     "editeur": "Kana",
@@ -22255,7 +22256,7 @@
     "vfDernierDate": "2021-05-28",
     "pays": "JP",
     "annee": 2013,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -22514,8 +22515,8 @@
     ],
     "requete": "bib.title all \"imago\" and bib.publisher any \"nobi\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": null,
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -22543,7 +22544,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.In_summer_lezard_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "inazuma-eleven-go": {
@@ -22902,9 +22903,9 @@
     "requete": "bib.title all \"integral monster\" and (bib.doctype=\"a\")"
    },
    "liensVus": {},
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssaiMN": "",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvEssai": "2026-11-25"
   },
@@ -22931,7 +22932,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 36,
     "tomes": "1-36",
@@ -22965,8 +22966,8 @@
     ],
     "requete": "bib.title all \"iruma ecole des demons\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 34,
     "editeur": "nobi nobi!",
@@ -22978,17 +22979,17 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Iruma-a-lecole-des-demons",
     "couv": "https://www.manga-news.com/public/images/series/.iruma-ecole-des-demons-1-nobi_medium.webp",
-    "vf": 36,
+    "vf": 37,
     "vfStatut": "En cours",
     "vo": 51,
     "voStatut": "En cours",
-    "vfDernier": 36,
-    "vfDernierDate": "2026-10-14",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 37,
+    "vfDernier": 37,
+    "vfDernierDate": "2026-12-02",
+    "vfProchainDate": "2027-02-03",
+    "vfProchain": 38,
     "pays": "JP",
     "annee": 2017,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -23059,8 +23060,8 @@
     ],
     "requete": "bib.title all \"isabella bird femme exploratrice\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 12,
     "editeur": "Ki-oon",
@@ -23080,7 +23081,7 @@
     "vfDernierDate": "2026-08-27",
     "pays": "JP",
     "annee": 2013,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -23111,7 +23112,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.jaco-galactic-patrol-man-glenat_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "jalouses": {
@@ -23285,7 +23286,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.jizo-glenat_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "jojo-s-bizarre-adventure-steel-ball-run": {
@@ -23450,7 +23451,7 @@
   },
   "journal-de-mobu": {
    "anilist": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 2,
     "tomes": "1-2",
@@ -23474,8 +23475,8 @@
     ],
     "requete": "bib.title all \"journal de mobu\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 1,
     "editeur": "Gallimard",
@@ -23493,7 +23494,7 @@
     "voStatut": "En cours",
     "vfDernier": 1,
     "vfDernierDate": "2025-04-02",
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -23835,13 +23836,13 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
-    "dernier": 10,
-    "tomes": "1-10",
-    "dateDernier": "2026-10",
+    "dernier": 11,
+    "tomes": "1-11",
+    "dateDernier": "2026-12",
     "editeur": "Kana",
-    "notices": 12,
+    "notices": 13,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb47667716q",
     "isbn1": "9782505132912",
@@ -23869,8 +23870,8 @@
     ],
     "requete": "bib.title all \"kagurabachi\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 9,
     "editeur": "Kana",
@@ -23889,7 +23890,7 @@
     "vfDernierDate": "2026-11-06",
     "pays": "JP",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -24297,14 +24298,14 @@
     ],
     "requete": "bib.title all \"kamisama school\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Kamisama-School",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 137526,
     "titre": "The Failure at God School",
@@ -24348,9 +24349,9 @@
     "vfProchain": 13,
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Kamisama_School_1_medium.webp"
@@ -24377,7 +24378,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 24,
     "tomes": "1-24",
@@ -24411,8 +24412,8 @@
     ],
     "requete": "bib.title all \"kemono incidents\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 24,
     "editeur": "Kurokawa",
@@ -24426,13 +24427,13 @@
     "couv": "https://www.manga-news.com/public/images/series/.Kemono-Incidents-1-kurokawa_medium.webp",
     "vf": 24,
     "vfStatut": "En cours",
-    "vo": 25,
-    "voStatut": "En cours",
+    "vo": 26,
+    "voStatut": "Terminé",
     "vfDernier": 24,
     "vfDernierDate": "2026-06-11",
     "pays": "JP",
     "annee": 2016,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -24651,7 +24652,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 16,
     "tomes": "1-10,12-16",
@@ -24685,8 +24686,8 @@
     ],
     "requete": "bib.title all \"kindergarten wars\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 15,
     "editeur": "Ki-oon",
@@ -24699,7 +24700,7 @@
     "couv": "https://www.manga-news.com/public/images/series/.Kindergarten_Wars_1_ki-oon_medium.webp",
     "vf": 16,
     "vfStatut": "En cours",
-    "vo": 18,
+    "vo": 19,
     "voStatut": "En cours",
     "vfDernier": 16,
     "vfDernierDate": "2026-10-01",
@@ -24707,7 +24708,7 @@
     "vfProchain": 17,
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -25021,7 +25022,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.koko-glenat_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "koko-debut": {
@@ -25156,8 +25157,8 @@
     ],
     "requete": "bib.title all \"komi cherche ses mots\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 25,
     "editeur": "Pika",
@@ -25169,17 +25170,17 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Komi-cherche-ses-mots",
     "couv": "https://www.manga-news.com/public/images/series/.Komi_cherche_ses_mots_1_pika_medium.webp",
-    "vf": 27,
+    "vf": 28,
     "vfStatut": "En cours",
     "vo": 37,
     "voStatut": "Terminé",
-    "vfDernier": 27,
-    "vfDernierDate": "2026-10-14",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 28,
+    "vfDernier": 28,
+    "vfDernierDate": "2026-12-02",
+    "vfProchainDate": "2027-02-03",
+    "vfProchain": 29,
     "pays": "JP",
     "annee": 2016,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -25219,7 +25220,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 10,
     "tomes": "1-6,9-10",
@@ -25256,8 +25257,8 @@
     ],
     "requete": "bib.title all \"kuma kuma kuma bear\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 11,
     "editeur": "Meian",
@@ -25275,11 +25276,11 @@
     "voStatut": "En cours",
     "vfDernier": 11,
     "vfDernierDate": "2026-06-12",
-    "vfProchainDate": "2026-12-16",
+    "vfProchainDate": "2026-12-18",
     "vfProchain": 1,
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -25794,7 +25795,7 @@
   "legende-de-hakutaku": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -25984,7 +25985,7 @@
   "librairie-celeste": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -26009,10 +26010,10 @@
     "vfProchain": 2,
     "pays": "FR",
     "annee": 2026,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 1,
     "tomes": "1",
@@ -26037,7 +26038,7 @@
     "mn": "https://www.manga-news.com/index.php/serie/Lights-Drag-Action",
     "maj": "2026-11-25"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Lights-drag-action-manga-visual_medium.webp",
    "couvVersion": 4
@@ -26078,8 +26079,8 @@
     ],
     "requete": "bib.title all \"liselotte et la foret des sorcieres\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 5,
     "editeur": "Delcourt",
@@ -26099,7 +26100,7 @@
     "vfDernierDate": "2015-07-01",
     "pays": "JP",
     "annee": 2011,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -26219,7 +26220,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.livre-de-la-jungle-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "loin-de-moi-pres-de-toi": {
@@ -26395,7 +26396,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.look-back-kaze_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "lost-lad-london": {
@@ -26814,8 +26815,8 @@
     ],
     "requete": "bib.title all \"luca veterinaire draconique\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 5,
     "editeur": "Glénat",
@@ -26837,7 +26838,7 @@
     "vfProchain": 7,
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -27244,11 +27245,11 @@
     "notices": 0,
     "requete": "bib.title all \"mafia dating sim\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "couvVersion": 4,
    "couvEssaiMN": "",
    "liensVus": {}
@@ -27284,8 +27285,8 @@
     ],
     "requete": "bib.title all \"magic maker\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 2,
     "editeur": "Komikku Editions",
@@ -27304,7 +27305,7 @@
     "vfDernierDate": "2023-05-25",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -27429,7 +27430,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 9,
     "tomes": "1-9",
@@ -27463,8 +27464,8 @@
     ],
     "requete": "bib.title all \"magus of the library\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 9,
     "editeur": "Ki-oon",
@@ -27484,7 +27485,7 @@
     "vfDernierDate": "2026-04-02",
     "pays": "JP",
     "annee": 2017,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -27870,7 +27871,7 @@
   },
   "majo-no-michi": {
    "anilist": null,
-   "anilistVerifie": "2026-10-30",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 1,
     "tomes": "1",
@@ -27889,8 +27890,8 @@
     ],
     "requete": "bib.title all \"majo no michi\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "couvFR": {
@@ -28022,7 +28023,7 @@
     "score": 1.0,
     "auteurDifferent": true
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 2,
     "tomes": "1-2",
@@ -28046,8 +28047,8 @@
     ],
     "requete": "bib.title all \"man in the window\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 2,
     "editeur": "Ki-oon",
@@ -28067,7 +28068,7 @@
     "vfDernierDate": "2017-08-24",
     "pays": "JP",
     "annee": 2015,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -28485,7 +28486,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.marie-antoinette-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "mariee-du-roi-dragon": {
@@ -28522,9 +28523,9 @@
     ],
     "requete": "bib.title all \"mariee du roi dragon\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 5,
     "editeur": "Michel Lafon",
@@ -28541,7 +28542,7 @@
     "vfDernierDate": "2025-10-16",
     "pays": "KR",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "couvVersion": 4,
@@ -28662,7 +28663,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.martin-luther-king-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "mashle": {
@@ -29195,7 +29196,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.mes-yeux-rives-sur-toi-akata_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "miaou-big-boss-le-magnifique": {
@@ -29388,7 +29389,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Mimosa__Momo_et_Moi_-_Rue_de_Sevres_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "minuscule": {
@@ -29413,7 +29414,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 13,
     "tomes": "1-13",
@@ -29449,8 +29450,8 @@
     ],
     "requete": "bib.title all \"minuscule\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 13,
     "editeur": "Komikku Editions",
@@ -29472,7 +29473,7 @@
     "vfProchain": 14,
     "pays": "JP",
     "annee": 2013,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -29489,7 +29490,7 @@
   },
   "miraculous": {
    "anilist": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 3,
     "tomes": "1-3",
@@ -29524,8 +29525,8 @@
     ],
     "requete": "bib.title all \"miraculous\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": null,
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -29553,7 +29554,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.mirages-emanon-ki-oon_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "miroirs": {
@@ -29572,7 +29573,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.miroirs-kaze_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "miserables": {
@@ -29585,9 +29586,9 @@
     "couv": "https://www.manga-news.com/public/images/series/.Les-Mise_rables-1-kurokawa_medium.webp",
     "editeurDifferent": true
    },
-   "couvEssai": "2026-11-25",
+   "couvEssai": "2026-12-07",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Les-Mise_rables-1-kurokawa_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "miss-marvel": {
@@ -29627,9 +29628,9 @@
    "liensVus": {
     "bedetheque": "serie-3541-BD-Miss-Marvel.html"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssaiMN": "",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
    "couvFR": {
@@ -29672,14 +29673,14 @@
     ],
     "requete": "bib.title all \"mission in the apocalypse\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Mission-in-the-Apocalypse",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 145531,
     "titre": "The Color of the End: Mission in the Apocalypse",
@@ -29720,9 +29721,9 @@
     "vfDernierDate": "2026-11-12",
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Mission_in_the_Apocalypse_T01_-_Delcourt_Tonkam_medium.webp",
    "couvVersion": 4
@@ -29784,8 +29785,8 @@
     ],
     "requete": "bib.title all \"mission yozakura family\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 26,
     "editeur": "Kana",
@@ -29796,17 +29797,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Mission:-Yozakura-Family",
     "couv": "https://www.manga-news.com/public/images/series/.Mission_Yozakura_Family_1_Kana_medium.webp",
-    "vf": 28,
-    "vfStatut": "En cours",
+    "vf": 29,
+    "vfStatut": "Terminé",
     "vo": 29,
     "voStatut": "Terminé",
-    "vfDernier": 28,
-    "vfDernierDate": "2026-08-28",
-    "vfProchainDate": "2026-12-04",
-    "vfProchain": 29,
+    "vfDernier": 29,
+    "vfDernierDate": "2026-12-04",
     "pays": "JP",
     "annee": 2019,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -30026,10 +30025,10 @@
     ],
     "requete": "bib.title all \"mofusand\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
-   "anilistVerifie": "2026-10-30",
+   "verifie": "2026-12-07",
+   "anilistVerifie": "2026-12-07",
    "couvVersion": 4,
    "liensVus": {},
    "couvEssaiMN": "",
@@ -30242,11 +30241,11 @@
    "anilist": null,
    "anilistVerifie": "2026-11-23",
    "bnf": {
-    "dernier": 20,
-    "tomes": "1-20",
-    "dateDernier": "2026-07",
+    "dernier": 21,
+    "tomes": "1-21",
+    "dateDernier": "2026-11",
     "editeur": "nobi nobi !",
-    "notices": 20,
+    "notices": 21,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb46873068g",
     "isbn1": "9782373494990",
@@ -30274,8 +30273,8 @@
     ],
     "requete": "bib.title all \"mon amie des tenebres\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 20,
     "editeur": "nobi nobi!",
@@ -30297,7 +30296,7 @@
     "vfProchain": 22,
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -30362,11 +30361,11 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.mon-voisin-totoro-anime-comics-glenat_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "monde-dans-leurs-yeux": {
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvFR": {
     "source": "Manga-News",
@@ -30400,7 +30399,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Le_Monde_de_Suzuka_Morino_-_Vega_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "monsieur-mechant-va-detruire-la-terre-apres-ses-conges": {
@@ -30439,8 +30438,8 @@
     ],
     "requete": "bib.title all \"monsieur mechant va detruire la terre apres ses conges\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 7,
     "editeur": "nobi nobi!",
@@ -30461,7 +30460,7 @@
     "vfProchain": 8,
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -30757,14 +30756,14 @@
     ],
     "requete": "bib.title all \"monthly girls nozaki kun\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Monthly-girls-Nozaki-kun",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 59211,
     "titre": "Monthly Girls' Nozaki-kun",
@@ -30804,9 +30803,9 @@
     "vfDernierDate": "2026-02-25",
     "pays": "JP",
     "annee": 2011,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/Monthly-girls-nozaki-kun-t1-prov.webp"
@@ -30838,7 +30837,7 @@
    "bnf": {
     "dernier": 2,
     "tomes": "1-2",
-    "dateDernier": "2025-04",
+    "dateDernier": "2025-06",
     "editeur": "Milan",
     "notices": 2,
     "autresEditeurs": [],
@@ -30858,8 +30857,8 @@
     ],
     "requete": "bib.title all \"moon et iro\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 1,
     "editeur": "Milan",
@@ -30879,7 +30878,7 @@
     "vfDernierDate": "2025-01-22",
     "pays": "KR",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -30925,14 +30924,14 @@
     ],
     "requete": "bib.title all \"morgana oz\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Morgana-Oz",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 4,
     "editeur": "Albin Michel",
@@ -30945,7 +30944,7 @@
     "lu": false,
     "vfDernierDate": "2026-06-03",
     "couv": "https://www.manga-news.com/public/images/series/.Morgana___Oz_-_tome_1_-_Albin_Michel_medium.webp",
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -31171,7 +31170,7 @@
    }
   },
   "my-broken-mariko": {
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvFR": {
     "source": "Manga-News",
@@ -31301,7 +31300,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 5,
     "tomes": "1-5",
@@ -31337,8 +31336,8 @@
     ],
     "requete": "bib.title all \"my happy marriage\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 5,
     "editeur": "Kurokawa",
@@ -31357,7 +31356,7 @@
     "vfDernierDate": "2026-10-08",
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -31566,8 +31565,8 @@
     "notices": 0,
     "requete": "bib.title all \"my love story with yamada kun at lvl999\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 10,
     "editeur": "Mana Books",
@@ -31586,7 +31585,7 @@
     "vfDernierDate": "2026-01-22",
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -31624,7 +31623,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 21,
     "tomes": "1-13,15-21",
@@ -31658,8 +31657,8 @@
     ],
     "requete": "bib.title all \"nana\" and bib.publisher any \"delcourt\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 21,
     "editeur": "Delcourt",
@@ -31679,7 +31678,7 @@
     "vfDernierDate": "2026-11-19",
     "pays": "JP",
     "annee": 1999,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -32119,14 +32118,14 @@
     ],
     "requete": "bib.title all \"nichijo\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Decitre",
     "tome": 3,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": null,
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -32192,7 +32191,7 @@
    "liensVus": {}
   },
   "ningyo": {
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
    "couvFR": {
     "source": "Manga-News",
@@ -32313,7 +32312,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.NonNonB__-_Cornelius_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "noragami": {
@@ -32415,7 +32414,7 @@
    "couvVersion": 4
   },
   "normaux": {
-   "anilistVerifie": "2026-10-30",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 1,
     "tomes": "1",
@@ -32435,8 +32434,8 @@
     "requete": "bib.title all \"normaux\" and (bib.doctype=\"a\")"
    },
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
-   "bnfVerifie": "2026-11-25",
+   "verifie": "2026-12-07",
+   "bnfVerifie": "2026-12-07",
    "couvVersion": 4,
    "liensVus": {},
    "couvEssaiMN": "",
@@ -32542,14 +32541,14 @@
     ],
     "requete": "bib.title all \"nos coeurs de chats\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Nos-Coeurs-de-chats",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 1,
     "editeur": "Doki Doki",
@@ -32571,7 +32570,7 @@
     "vfProchain": 3,
     "pays": "JP",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -32594,13 +32593,13 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.nos-meilleures-vies-casterman_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "nos-rendez-vous-gourmands": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -32620,7 +32619,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.nos-yeux-fermes-pika_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "nouilles-tchajang": {
@@ -32639,7 +32638,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.nouillestchajang_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "nouvelles-extraordinaires-d-edgar-allan-poe": {
@@ -32658,7 +32657,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.nouvelle-edgar-alan-poe-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "nova": {
@@ -32750,9 +32749,9 @@
     ],
     "requete": "bib.title all \"nova et la foret des monstres\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 1,
     "editeur": "Komikku Editions",
@@ -32773,7 +32772,7 @@
     "vfProchain": 2,
     "pays": "JP",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "couvVersion": 4,
@@ -32835,7 +32834,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.obara_Chroniques_des_Abysses_NH_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "ocean-rush": {
@@ -32896,8 +32895,8 @@
     ],
     "requete": "bib.title all \"ocean rush\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 7,
     "editeur": "Akata",
@@ -32918,7 +32917,7 @@
     "vfProchain": 8,
     "pays": "JP",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -32954,14 +32953,14 @@
     ],
     "requete": "bib.title all \"ochibi et ses amis\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Ochibi-et-ses-amis",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 2,
     "editeur": "Rue de Sèvres",
@@ -32982,7 +32981,7 @@
     "vfProchain": 3,
     "pays": "JP",
     "annee": 2008,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -33201,14 +33200,14 @@
     ],
     "requete": "bib.title all \"omniscient reader viewpoint\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Lecteur-omniscient",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 119257,
     "titre": "Omniscient Reader",
@@ -33256,9 +33255,9 @@
     "vfProchain": 12,
     "pays": "KR",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Omniscient-Readers-Viewpoint_t1_pika_medium.webp"
@@ -33290,7 +33289,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 112,
     "tomes": "1-12,14-112",
@@ -33326,8 +33325,8 @@
     ],
     "requete": "bib.title all \"one piece\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 112,
     "editeur": "Glénat",
@@ -33339,17 +33338,17 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/One-piece-Edition-originale",
     "couv": "https://www.manga-news.com/public/images/series/.one-piece-manga-1-glenat_medium.webp",
-    "vf": 113,
+    "vf": 114,
     "vfStatut": "En cours",
-    "vo": 115,
+    "vo": 116,
     "voStatut": "En cours",
-    "vfDernier": 113,
-    "vfDernierDate": "2026-09-23",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 114,
+    "vfDernier": 114,
+    "vfDernierDate": "2026-12-02",
+    "vfProchainDate": "2027-04-07",
+    "vfProchain": 115,
     "pays": "JP",
     "annee": 1997,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -33391,7 +33390,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 35,
     "tomes": "1-35",
@@ -33425,8 +33424,8 @@
     ],
     "requete": "bib.title all \"one punch man\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 34,
     "editeur": "Kurokawa",
@@ -33440,7 +33439,7 @@
     "couv": "https://www.manga-news.com/public/images/series/.one-punch-man-1-kurokawa_medium.webp",
     "vf": 35,
     "vfStatut": "En cours",
-    "vo": 37,
+    "vo": 38,
     "voStatut": "En cours",
     "vfDernier": 35,
     "vfDernierDate": "2026-10-15",
@@ -33448,7 +33447,7 @@
     "vfProchain": 36,
     "pays": "JP",
     "annee": 2012,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -33568,7 +33567,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.operation_mort_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "orange": {
@@ -33683,7 +33682,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.orme-du-caucase-1er-edition-casterman_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "oublies": {
@@ -33858,7 +33857,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.our-dining-table-taifu_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "our-summer-holiday": {
@@ -33877,7 +33876,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.our-summer-holiday-t1_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "oxalis-et-l-or": {
@@ -34081,7 +34080,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 9,
     "tomes": "1-9",
@@ -34115,8 +34114,8 @@
     ],
     "requete": "bib.title all \"palais des assassins\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 9,
     "editeur": "Ki-oon",
@@ -34127,17 +34126,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Palais-des-Assassins-le",
     "couv": "https://www.manga-news.com/public/images/series/.Le_Palais_des_assassins_T01_-_Ki-oon_medium.webp",
-    "vf": 9,
+    "vf": 10,
     "vfStatut": "En cours",
     "vo": 11,
     "voStatut": "En cours",
-    "vfDernier": 9,
-    "vfDernierDate": "2026-07-02",
-    "vfProchainDate": "2026-12-03",
-    "vfProchain": 10,
+    "vfDernier": 10,
+    "vfDernierDate": "2026-12-03",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -34185,14 +34182,14 @@
     ],
     "requete": "bib.title all \"pan pan panda\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": null,
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -34314,7 +34311,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 11,
     "tomes": "1-11",
@@ -34348,8 +34345,8 @@
     ],
     "requete": "bib.title all \"paradis des chiens\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 11,
     "editeur": "Glénat",
@@ -34368,7 +34365,7 @@
     "vfDernierDate": "2020-06-17",
     "pays": "JP",
     "annee": 2012,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -34483,7 +34480,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.parfum-des-hommes-atrabil_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "pays-des-cerisiers": {
@@ -34502,7 +34499,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.pays-des-cerisiers-edition-2023_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "peace-maker": {
@@ -34654,7 +34651,7 @@
   "pensees-noires": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -34863,7 +34860,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 4,
     "tomes": "1-4",
@@ -34897,8 +34894,8 @@
     ],
     "requete": "bib.title all \"petit requin\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 4,
     "editeur": "Rue de Sèvres",
@@ -34917,7 +34914,7 @@
     "vfDernierDate": "2025-09-24",
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -35002,15 +34999,15 @@
   },
   "petite-faiseuse-de-livres-deuxieme-arc": {
    "couvEssai": "2026-11-25",
-   "anilistVerifie": "2026-11-04",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": null,
     "notices": 0,
     "requete": "bib.title all \"petite faiseuse de livres deuxieme arc\" and (bib.doctype=\"a\")"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssaiMN": "",
    "liensVus": {}
   },
@@ -35030,7 +35027,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.les-petites-contemplations-urban-china_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "petits-en-cas-de-monsieur-matcha": {
@@ -35196,14 +35193,14 @@
     ],
     "requete": "bib.title all \"phantom busters\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Phantom-Busters",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 168984,
     "titre": "Phantom Busters",
@@ -35247,9 +35244,9 @@
     "vfDernierDate": "2026-10-01",
     "pays": "JP",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Phantom-Busters_t1_kioon_medium.webp"
@@ -35639,7 +35636,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 22,
     "tomes": "1-3,5-22",
@@ -35673,8 +35670,8 @@
     ],
     "requete": "bib.title all \"plum un amour de chat\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 22,
     "editeur": "Soleil",
@@ -35686,17 +35683,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Plum-un-amour-de-chat",
     "couv": "https://www.manga-news.com/public/images/series/.plum-amour-de-chat_medium.webp",
-    "vf": 22,
+    "vf": 23,
     "vfStatut": "En cours",
     "vo": 29,
     "voStatut": "En cours",
-    "vfDernier": 22,
-    "vfDernierDate": "2025-12-03",
-    "vfProchainDate": "2026-12-03",
-    "vfProchain": 23,
+    "vfDernier": 23,
+    "vfDernierDate": "2026-12-03",
     "pays": "JP",
     "annee": 2008,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -35727,7 +35722,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Plus_Belle_Couleur_du_Monde_glenat_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "pluto": {
@@ -35861,14 +35856,14 @@
     ],
     "requete": "bib.title all \"pokemon ecarlate et violet\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
    "couvEssaiMN": "",
@@ -36281,7 +36276,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.pommes-miracle-akata_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "pompon-compagnie": {
@@ -36300,7 +36295,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Pompon___compagnie_-_Renard_Dor__medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "pourquoi-je-galere-toujours-en-amour": {
@@ -36319,7 +36314,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Pourquoi-je-galere-toujours-en-amour-akata_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "power-gamer-adventure": {
@@ -36453,8 +36448,8 @@
     ],
     "requete": "bib.title all \"princesse detective\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 17,
     "editeur": "nobi nobi!",
@@ -36474,7 +36469,7 @@
     "vfDernierDate": "2025-03-19",
     "pays": "JP",
     "annee": 2010,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -36658,7 +36653,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 7,
     "tomes": "1-7",
@@ -36692,8 +36687,8 @@
     ],
     "requete": "bib.title all \"princesse vagabonde\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 7,
     "editeur": "Urban China",
@@ -36713,7 +36708,7 @@
     "vfDernierDate": "2017-01-13",
     "pays": "CN",
     "annee": 2011,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -36757,14 +36752,14 @@
     ],
     "requete": "bib.title all \"principal\" and bib.publisher any \"akata\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Principal",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 65273,
     "titre": "Principal",
@@ -36798,17 +36793,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Principal",
     "couv": "https://www.manga-news.com/public/images/series/.Principal_-_Tome_1_-_Akata_medium.webp",
-    "vf": 3,
+    "vf": 4,
     "vfStatut": "En cours",
     "vo": 7,
     "voStatut": "Terminé",
-    "vfDernier": 3,
-    "vfDernierDate": "2026-08-26",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 4,
+    "vfDernier": 4,
+    "vfDernierDate": "2026-12-02",
     "pays": "JP",
     "annee": 2010,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -37085,14 +37078,14 @@
     ],
     "requete": "bib.title all \"promenons nous dans espace\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Promenons-nous-dans-lespace",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 168727,
     "titre": "Spacewalking With You",
@@ -37135,9 +37128,9 @@
     "vfProchain": 5,
     "pays": "JP",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Promenons-nous_dans_l_espace_-_Tome_01_-_Glenat_medium.webp"
@@ -37416,11 +37409,11 @@
    "anilist": null,
    "anilistVerifie": "2026-11-23",
    "bnf": {
-    "dernier": 17,
-    "tomes": "1-17",
-    "dateDernier": "2026-09",
+    "dernier": 18,
+    "tomes": "1-18",
+    "dateDernier": "2026-11",
     "editeur": "nobi nobi !",
-    "notices": 17,
+    "notices": 18,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb473991337",
     "isbn1": "9782373497977",
@@ -37448,8 +37441,8 @@
     ],
     "requete": "bib.title all \"quatre freres yuzuki\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 15,
     "editeur": "nobi nobi!",
@@ -37470,7 +37463,7 @@
     "vfProchain": 19,
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -37627,8 +37620,8 @@
     "notices": 0,
     "requete": "bib.title all \"quitter la ville\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 1,
     "editeur": "Atrabile",
@@ -37646,7 +37639,7 @@
     "voStatut": "Terminé",
     "vfDernier": 1,
     "vfDernierDate": "2009-05-15",
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -37722,8 +37715,8 @@
     ],
     "requete": "bib.title all \"radiant\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 19,
     "editeur": "Ankama Editions",
@@ -37741,7 +37734,7 @@
     "vfDernierDate": "2026-10-30",
     "pays": "FR",
     "annee": 2013,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -37784,13 +37777,13 @@
     "score": 1.0,
     "auteurDifferent": true
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
-    "dernier": 19,
-    "tomes": "1-19",
-    "dateDernier": "2026-09",
+    "dernier": 20,
+    "tomes": "1-20",
+    "dateDernier": "2026-12",
     "editeur": "Ki-oon",
-    "notices": 20,
+    "notices": 21,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb46996106h",
     "isbn1": "9791032712191",
@@ -37818,8 +37811,8 @@
     ],
     "requete": "bib.title all \"ranking of kings\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 18,
     "editeur": "Ki-oon",
@@ -37830,17 +37823,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Ranking-of-Kings",
     "couv": "https://www.manga-news.com/public/images/series/.ranking-of-kings-1-kioon_medium.webp",
-    "vf": 18,
+    "vf": 20,
     "vfStatut": "En cours",
     "vo": 23,
     "voStatut": "En cours",
-    "vfDernier": 19,
-    "vfDernierDate": "2026-08-13",
-    "vfProchainDate": "2026-12-03",
-    "vfProchain": 20,
+    "vfDernier": 20,
+    "vfDernierDate": "2026-12-03",
     "pays": "JP",
     "annee": 2017,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -38118,7 +38109,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.reine-des-neige-II-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "renard-et-le-petit-tanuki": {
@@ -38230,7 +38221,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.reset_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "retour-du-clan-hwasan": {
@@ -38267,9 +38258,9 @@
     ],
     "requete": "bib.title all \"retour du clan hwasan\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 132144,
     "titre": "Return of the Blossoming Blade",
@@ -38311,9 +38302,9 @@
     "vfDernierDate": "2025-11-06",
     "pays": "KR",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "couvVersion": 4,
    "couvFR": {
     "source": "Manga-News",
@@ -38339,7 +38330,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.reverie-golo-zhao-casterman_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "reveries-d-emanon": {
@@ -38358,7 +38349,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.reveries-emanon-ki-oon_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "rhapsody-in-red": {
@@ -38390,14 +38381,14 @@
     ],
     "requete": "bib.title all \"rhapsody in red\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Rhapsody-in-Red",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 176652,
     "titre": "Rhapsody in Red",
@@ -38430,17 +38421,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Rhapsody-in-Red",
     "couv": "https://www.manga-news.com/public/images/series/.Rhapsody_in_Red_T01_-_Delcourt_Tonkam_medium.webp",
-    "vf": 3,
-    "vfStatut": "En cours",
+    "vf": 5,
+    "vfStatut": "Terminé",
     "vo": 5,
     "voStatut": "Terminé",
-    "vfDernier": 4,
-    "vfDernierDate": "2026-05-07",
-    "vfProchainDate": "2026-12-03",
-    "vfProchain": 5,
+    "vfDernier": 5,
+    "vfDernierDate": "2026-12-03",
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -38825,14 +38814,14 @@
     ],
     "requete": "bib.title all \"ruridragon\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Ruridragon",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 150440,
     "titre": "RuriDragon",
@@ -38868,7 +38857,7 @@
     "couv": "https://www.manga-news.com/public/images/series/.ruridragon-1-glenat_medium.webp",
     "vf": 5,
     "vfStatut": "En cours",
-    "vo": 5,
+    "vo": 6,
     "voStatut": "En cours",
     "vfDernier": 5,
     "vfDernierDate": "2026-10-21",
@@ -38876,9 +38865,9 @@
     "vfProchain": 6,
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.ruridragon-1-glenat_medium.webp"
@@ -38902,14 +38891,14 @@
     ],
     "requete": "bib.title all \"class heroine\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Decitre",
     "tome": 1,
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
    "couvVersion": 4,
@@ -39001,7 +38990,7 @@
    "mangaNews": null,
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "sailor-moon": {
@@ -39320,10 +39309,10 @@
    "anilistVerifie": "2026-11-23",
    "bnf": {
     "dernier": 23,
-    "tomes": "1-16,18-23",
+    "tomes": "1-23",
     "dateDernier": "2026-10",
     "editeur": "Glénat",
-    "notices": 23,
+    "notices": 24,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb47008660w",
     "isbn1": "9782344050989",
@@ -39351,8 +39340,8 @@
     ],
     "requete": "bib.title all \"sakamoto days\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 22,
     "editeur": "Glénat",
@@ -39373,7 +39362,7 @@
     "vfProchain": 24,
     "pays": "JP",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -39477,11 +39466,11 @@
   },
   "sanda": {
    "bnf": {
-    "dernier": 10,
-    "tomes": "1-10",
-    "dateDernier": "2026-10",
+    "dernier": 11,
+    "tomes": "1-11",
+    "dateDernier": "2026-12",
     "editeur": "Ki-oon",
-    "notices": 12,
+    "notices": 13,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb48573060g",
     "isbn1": "9791032720318",
@@ -39509,14 +39498,14 @@
     ],
     "requete": "bib.title all \"sanda\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/SANDA",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 136680,
     "titre": "SANDA",
@@ -39549,17 +39538,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/SANDA",
     "couv": "https://www.manga-news.com/public/images/series/.Sanda_T01__-_Ki-oon_medium.webp",
-    "vf": 10,
+    "vf": 11,
     "vfStatut": "En cours",
     "vo": 16,
     "voStatut": "Terminé",
-    "vfDernier": 10,
-    "vfDernierDate": "2026-10-01",
-    "vfProchainDate": "2026-12-03",
-    "vfProchain": 11,
+    "vfDernier": 11,
+    "vfDernierDate": "2026-12-03",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -39569,7 +39556,7 @@
   "sanji-s-food-wars": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -39589,7 +39576,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.sans-meme-nous-dire-au-revoir-kana_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "save-me-pythie": {
@@ -39863,7 +39850,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 2,
     "tomes": "1-2",
@@ -39887,8 +39874,8 @@
     ],
     "requete": "bib.title all \"sayonara miniskirt\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 2,
     "editeur": "Soleil",
@@ -39908,7 +39895,7 @@
     "vfDernierDate": "2021-01-13",
     "pays": "JP",
     "annee": 2019,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -40286,7 +40273,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.seediq-bale-akata_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "seki-mon-voisin-de-classe": {
@@ -40312,7 +40299,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 10,
     "tomes": "1-10",
@@ -40346,8 +40333,8 @@
     ],
     "requete": "bib.title all \"seki mon voisin de classe\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 10,
     "editeur": "Akata",
@@ -40367,7 +40354,7 @@
     "vfDernierDate": "2017-12-07",
     "pays": "JP",
     "annee": 2010,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -40476,7 +40463,7 @@
   "sentier-des-douaniers": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -40496,7 +40483,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.seraphim_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "servamp": {
@@ -40557,8 +40544,8 @@
     ],
     "requete": "bib.title all \"servamp\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 23,
     "editeur": "Doki Doki",
@@ -40578,7 +40565,7 @@
     "vfDernierDate": "2026-06-03",
     "pays": "JP",
     "annee": 2012,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -40632,10 +40619,10 @@
     "vfDernierDate": "2026-10-02",
     "pays": "JP",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
-   "verifie": "2026-11-25",
+   "anilistVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 4,
     "tomes": "1-4",
@@ -40670,7 +40657,7 @@
     "requete": "bib.title all \"servant beasts\" and (bib.doctype=\"a\")"
    },
    "couvEssai": "2026-11-25",
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvVersion": 4,
    "couvFR": {
     "source": "Manga-News",
@@ -40707,7 +40694,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 8,
     "tomes": "1-8",
@@ -40741,8 +40728,8 @@
     ],
     "requete": "bib.title all \"seule la mort attend la vilaine\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 8,
     "editeur": "Kotoon",
@@ -40761,7 +40748,7 @@
     "vfProchain": 10,
     "pays": "KR",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -40913,10 +40900,10 @@
     "vfProchain": 21,
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
-   "verifie": "2026-11-25",
+   "anilistVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 20,
     "tomes": "1-20",
@@ -40956,7 +40943,7 @@
     "mn": "https://www.manga-news.com/index.php/serie/Shadows-House",
     "maj": "2026-11-25"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.shadow-house-1-glenat_medium.webp",
    "couvVersion": 4
@@ -40987,13 +40974,13 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
-    "dernier": 21,
-    "tomes": "1-21",
-    "dateDernier": "2026-09",
+    "dernier": 22,
+    "tomes": "1-22",
+    "dateDernier": "2026-11",
     "editeur": "Glénat",
-    "notices": 21,
+    "notices": 22,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb46871316k",
     "isbn1": "9782344048771",
@@ -41021,8 +41008,8 @@
     ],
     "requete": "bib.title all \"shangri la frontier\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 20,
     "editeur": "Glénat",
@@ -41044,7 +41031,7 @@
     "vfProchain": 23,
     "pays": "JP",
     "annee": 2020,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -41082,7 +41069,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 4,
     "tomes": "1-4",
@@ -41116,8 +41103,8 @@
     ],
     "requete": "bib.title all \"she wasn guy\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 3,
     "editeur": "Mangetsu",
@@ -41136,7 +41123,7 @@
     "vfDernierDate": "2026-10-14",
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -41277,20 +41264,20 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Shiba-Inu-Rooms",
     "couv": "https://www.manga-news.com/public/images/series/.shiba-inu-rooms-doki-doki-1_medium.webp",
-    "vf": 4,
+    "vf": 5,
     "vfStatut": "En cours",
     "vo": 9,
     "voStatut": "En cours",
-    "vfDernier": 4,
-    "vfDernierDate": "2026-10-07",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 5,
+    "vfDernier": 5,
+    "vfDernierDate": "2026-12-02",
+    "vfProchainDate": "2027-02-03",
+    "vfProchain": 6,
     "pays": "JP",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-23",
-   "verifie": "2026-11-25",
+   "anilistVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 4,
     "tomes": "1-4",
@@ -41330,7 +41317,7 @@
     "mn": "https://www.manga-news.com/index.php/serie/Shiba-Inu-Rooms",
     "maj": "2026-11-25"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.shiba-inu-rooms-doki-doki-1_medium.webp"
@@ -41481,7 +41468,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 27,
     "tomes": "1-27",
@@ -41515,8 +41502,8 @@
     ],
     "requete": "bib.title all \"shirayuki aux cheveux rouges\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 27,
     "editeur": "Kana",
@@ -41536,7 +41523,7 @@
     "vfDernierDate": "2025-11-28",
     "pays": "JP",
     "annee": 2007,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -41611,8 +41598,8 @@
     ],
     "requete": "bib.title all \"show ha shoten\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 9,
     "editeur": "Kana",
@@ -41623,17 +41610,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Show-ha-Shoten",
     "couv": "https://www.manga-news.com/public/images/series/.show-ha-shoten-1-kana_medium.webp",
-    "vf": 9,
+    "vf": 10,
     "vfStatut": "En cours",
     "vo": 11,
     "voStatut": "Terminé",
-    "vfDernier": 9,
-    "vfDernierDate": "2026-06-26",
-    "vfProchainDate": "2026-12-04",
-    "vfProchain": 10,
+    "vfDernier": 10,
+    "vfDernierDate": "2026-12-04",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -41823,7 +41808,7 @@
     "score": 1.0,
     "auteurDifferent": true
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 7,
     "tomes": "1-7",
@@ -41857,8 +41842,8 @@
     ],
     "requete": "bib.title all \"silence\" and bib.publisher any \"kana dargaud\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 7,
     "editeur": "Kana",
@@ -41869,15 +41854,13 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Silence",
     "couv": "https://www.manga-news.com/public/images/series/.Silence_-_Tome_1_-_Kana_medium.webp",
-    "vf": 7,
+    "vf": 8,
     "vfStatut": "En cours",
-    "vfDernier": 7,
-    "vfDernierDate": "2026-07-10",
-    "vfProchainDate": "2026-12-04",
-    "vfProchain": 8,
+    "vfDernier": 8,
+    "vfDernierDate": "2026-12-04",
     "pays": "FR",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -41905,7 +41888,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Silent_Blue_-_Delcourt_-_Tonkam_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "silver-spoon": {
@@ -42483,7 +42466,7 @@
   },
   "solo-leveling-ragnarok": {
    "couvEssai": "2026-11-25",
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": null,
     "notices": 0,
@@ -42514,9 +42497,9 @@
     "auto": true,
     "score": 1.0
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "couvVersion": 4,
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssaiMN": "",
    "liensVus": {}
   },
@@ -42640,8 +42623,8 @@
     ],
     "requete": "bib.title all \"somali et esprit de la foret\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 6,
     "editeur": "Komikku Editions",
@@ -42661,7 +42644,7 @@
     "vfDernierDate": "2020-06-25",
     "pays": "JP",
     "annee": 2015,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -42777,10 +42760,10 @@
    "anilistVerifie": "2026-11-23",
    "bnf": {
     "dernier": 7,
-    "tomes": "1-5,7",
+    "tomes": "1-7",
     "dateDernier": "2026-08",
     "editeur": "Glénat",
-    "notices": 6,
+    "notices": 7,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb469601200",
     "isbn1": "9782344049150",
@@ -42808,8 +42791,8 @@
     ],
     "requete": "bib.title all \"sorciere aux champignons\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 6,
     "editeur": "Glénat",
@@ -42829,7 +42812,7 @@
     "vfDernierDate": "2026-08-19",
     "pays": "JP",
     "annee": 2019,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -43153,7 +43136,7 @@
     "id": 75143,
     "titre": "Kono Oto Tomare!",
     "titreVO": "Kono Oto Tomare!",
-    "statut": "RELEASING",
+    "statut": "FINISHED",
     "volumes": 35,
     "format": "MANGA",
     "pays": "JP",
@@ -43172,7 +43155,7 @@
     "score": 0.97,
     "auteurDifferent": true
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 21,
     "tomes": "1-21",
@@ -43206,8 +43189,8 @@
     ],
     "requete": "bib.title all \"sounds of life\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 20,
     "editeur": "Akata",
@@ -43228,7 +43211,7 @@
     "vfProchain": 22,
     "pays": "JP",
     "annee": 2012,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -43256,7 +43239,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Sous-un-ciel-nouveau-ki-oon_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "souvenirs-d-emanon": {
@@ -43275,7 +43258,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.souvenirs-emanon-ki-oon_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "spider-man": {
@@ -43366,7 +43349,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.spirale_01-2_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "splatoon": {
@@ -43489,7 +43472,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 16,
     "tomes": "1-16",
@@ -43523,8 +43506,8 @@
     ],
     "requete": "bib.title all \"spy family\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 16,
     "editeur": "Kurokawa",
@@ -43544,7 +43527,7 @@
     "vfDernierDate": "2026-11-12",
     "pays": "JP",
     "annee": 2019,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -43575,7 +43558,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.stand-be-me-love-letter-akata_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "star-strike-it-rich": {
@@ -43885,14 +43868,14 @@
     ],
     "requete": "bib.title all \"stray dog\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Stray-Dog",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 33303,
     "titre": "STRAY DOG",
@@ -43929,11 +43912,11 @@
     "vfStatut": "En cours",
     "vfDernier": 7,
     "vfDernierDate": "2025-12-03",
-    "vfProchainDate": "2027-01-20",
+    "vfProchainDate": "2027-04-21",
     "vfProchain": 8,
     "pays": "FR",
     "annee": 2013,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -44091,9 +44074,9 @@
     ],
     "requete": "bib.title all \"sukima\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 162701,
     "titre": "Sukima",
@@ -44135,7 +44118,7 @@
     "vfProchain": 4,
     "pays": "TW",
     "annee": 2023,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "couvVersion": 4,
@@ -44263,8 +44246,8 @@
     ],
     "requete": "bib.title all \"super mario manga adventures\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 36,
     "editeur": "Soleil",
@@ -44283,7 +44266,7 @@
     "vfDernierDate": "2026-11-05",
     "pays": "JP",
     "annee": 1991,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -44455,14 +44438,14 @@
     ],
     "requete": "bib.title all \"switch family\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Switch-Family",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 4,
     "editeur": "Ki-oon",
@@ -44479,7 +44462,7 @@
     "vfDernierDate": "2025-12-04",
     "pays": "JP",
     "annee": 2025,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-23",
    "liensVus": {},
@@ -44794,8 +44777,8 @@
     ],
     "requete": "bib.title all \"talli fille de la lune\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 3,
     "editeur": "Ankama Editions",
@@ -44812,7 +44795,7 @@
     "vfDernierDate": "2021-01-22",
     "pays": "FR",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -45011,14 +44994,14 @@
   },
   "tenor-saxophone-miyamoto-dai-blue-giant": {
    "anilist": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": null,
     "notices": 0,
     "requete": "bib.title all \"tenor saxophone miyamoto dai blue giant\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "liensVus": {
@@ -45051,7 +45034,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 23,
     "tomes": "1-23",
@@ -45085,8 +45068,8 @@
     ],
     "requete": "bib.title all \"terra formars\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 23,
     "editeur": "Crunchyroll - Editions",
@@ -45106,7 +45089,7 @@
     "vfDernierDate": "2025-06-25",
     "pays": "JP",
     "annee": 2011,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -45229,7 +45212,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Le_Terrarium_dans_mon_tiroir_-_Casterman_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "terre-de-reves": {
@@ -45248,7 +45231,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.terre_reves_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "terror-man": {
@@ -45285,14 +45268,14 @@
     ],
     "requete": "bib.title all \"terror man\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Terror-Man",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 86785,
     "titre": "Terror Man",
@@ -45333,7 +45316,7 @@
     "vfDernierDate": "2026-06-17",
     "pays": "KR",
     "annee": 2015,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -45350,9 +45333,9 @@
     "couv": "https://www.manga-news.com/public/images/series/.Terukan-boys-1-doki_medium.webp",
     "editeurDifferent": true
    },
-   "couvEssai": "2026-11-25",
+   "couvEssai": "2026-12-07",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Terukan-boys-1-doki_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "the-arms-peddler": {
@@ -45404,14 +45387,14 @@
     ],
     "requete": "bib.title all \"the beginning after the end\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/The-Beginning-After-The-End",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 11,
     "editeur": "Kbooks",
@@ -45428,9 +45411,9 @@
     "vfDernierDate": "2026-10-08",
     "pays": "KR",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-10-23",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.The_Beginning_After_The_End_1_kbooks_medium.webp"
@@ -45445,14 +45428,14 @@
     "couv": "https://www.manga-news.com/public/images/series/.The_Big_Wall_paulsen_medium.webp",
     "editeurDifferent": true
    },
-   "couvEssai": "2026-11-25",
+   "couvEssai": "2026-12-07",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.The_Big_Wall_paulsen_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "the-bugle-call": {
    "anilist": null,
-   "anilistVerifie": "2026-10-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 11,
     "tomes": "1-11",
@@ -45486,8 +45469,8 @@
     ],
     "requete": "bib.title all \"the bugle call\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 10,
     "editeur": "Ki-oon",
@@ -45506,7 +45489,7 @@
     "vfDernierDate": "2026-10-01",
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -45552,14 +45535,14 @@
     ],
     "requete": "bib.title all \"the druid of seoul station\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/The-Druid-of-Seoul-Station",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 135369,
     "titre": "The Druid of Seoul Station",
@@ -45602,7 +45585,7 @@
     "vfProchain": 12,
     "pays": "KR",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -45665,8 +45648,8 @@
     ],
     "requete": "bib.title all \"the elusive samurai\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 19,
     "editeur": "Kana",
@@ -45687,7 +45670,7 @@
     "vfProchain": 21,
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -45723,14 +45706,14 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": null,
     "notices": 0,
     "requete": "bib.title all \"the faraway paladin\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": null,
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -46189,14 +46172,14 @@
     ],
     "requete": "bib.title all \"the regalia of the underdog\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/The-Regalia-of-the-Underdog",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 180776,
     "titre": "The Regalia of the Underdog",
@@ -46232,7 +46215,7 @@
     "couv": "https://www.manga-news.com/public/images/series/.The-Regalia-of-the-Underdog_t1_glenat_medium.webp",
     "vf": 2,
     "vfStatut": "En cours",
-    "vo": 3,
+    "vo": 4,
     "voStatut": "En cours",
     "vfDernier": 2,
     "vfDernierDate": "2026-07-01",
@@ -46240,9 +46223,9 @@
     "vfProchain": 3,
     "pays": "JP",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.The-Regalia-of-the-Underdog_t1_glenat_medium.webp"
@@ -46395,8 +46378,8 @@
     ],
     "requete": "bib.title all \"the summer hikaru died\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 7,
     "editeur": "Pika",
@@ -46417,7 +46400,7 @@
     "vfProchain": 9,
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -46572,7 +46555,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 10,
     "tomes": "1-10",
@@ -46606,8 +46589,8 @@
     ],
     "requete": "bib.title all \"the witch and the beast\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 10,
     "editeur": "Pika",
@@ -46627,7 +46610,7 @@
     "vfDernierDate": "2023-05-03",
     "pays": "JP",
     "annee": 2016,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -46658,7 +46641,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.wize-wize-beasts-wisdoms-nagabe-komikku_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "thermae-romae": {
@@ -46993,8 +46976,8 @@
     ],
     "requete": "bib.title all \"today burger\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 10,
     "editeur": "Soleil",
@@ -47013,7 +46996,7 @@
     "vfDernierDate": "2026-08-27",
     "pays": "JP",
     "annee": 2015,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -47054,7 +47037,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 25,
     "tomes": "0-25",
@@ -47088,8 +47071,8 @@
     ],
     "requete": "bib.title all \"toilet bound hanako kun\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 24,
     "editeur": "Pika",
@@ -47109,7 +47092,7 @@
     "vfDernierDate": "2026-10-21",
     "pays": "JP",
     "annee": 2015,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -47493,7 +47476,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.tomie_01_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "toriko": {
@@ -47640,7 +47623,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.tout-au-bout-du-quartier-mangetsu_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "trait-pour-trait-dessine-et-tais-toi": {
@@ -47733,7 +47716,7 @@
   },
   "tresors-de-tsukasa-hojo": {
    "anilist": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 3,
     "tomes": "1-3",
@@ -47767,8 +47750,8 @@
     ],
     "requete": "bib.title all \"tresors de tsukasa hojo\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "couvFR": {
@@ -47886,7 +47869,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.trois-mousquetaires-classique-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "tsubasa": {
@@ -47950,7 +47933,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 9,
     "tomes": "1-9",
@@ -47984,8 +47967,8 @@
     ],
     "requete": "bib.title all \"tsugai daemons of the shadow realm\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 10,
     "editeur": "Kurokawa",
@@ -48005,7 +47988,7 @@
     "vfDernierDate": "2026-11-12",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -48114,7 +48097,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 13,
     "tomes": "1-13",
@@ -48148,8 +48131,8 @@
     ],
     "requete": "bib.title all \"two aced tamon\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 12,
     "editeur": "Crunchyroll - Editions",
@@ -48160,17 +48143,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Two-F-aced",
     "couv": "https://www.manga-news.com/public/images/series/.Two_Faced_Tamon_1_crunchy_medium.webp",
-    "vf": 13,
+    "vf": 14,
     "vfStatut": "En cours",
     "vo": 17,
     "voStatut": "En cours",
-    "vfDernier": 13,
-    "vfDernierDate": "2026-08-19",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 14,
+    "vfDernier": 14,
+    "vfDernierDate": "2026-12-02",
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -48207,7 +48188,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.UN_AMOUR_D_MONIAQUE_-_Le_Lezard_Noir_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 1,
     "editeur": "Lézard Noir (le)",
@@ -48238,7 +48219,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.un-dernier-soir-a-pekiglenat_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "un-drole-de-pere": {
@@ -48353,7 +48334,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.ete-tsurumaki-ihmo_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "un-second-au-revoir": {
@@ -48445,7 +48426,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.zoo-en-hiver-ecritures-2009_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "undercurrent": {
@@ -48464,13 +48445,13 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/undercurrent.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "understella": {
    "couvVersion": 4,
    "couvEssai": "2026-11-25",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": ""
   },
@@ -48974,8 +48955,8 @@
     "notices": 0,
     "requete": "bib.title all \"vacances de jesus et bouddha\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 21,
     "editeur": "Kurokawa",
@@ -48995,7 +48976,7 @@
     "vfDernierDate": "2026-08-20",
     "pays": "JP",
     "annee": 2008,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -49036,7 +49017,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 37,
     "tomes": "1-37",
@@ -49070,8 +49051,8 @@
     ],
     "requete": "bib.title all \"vagabond\" and bib.publisher any \"tonkam delcourt\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 37,
     "editeur": "Delcourt / Tonkam",
@@ -49091,7 +49072,7 @@
     "vfDernierDate": "2026-01-22",
     "pays": "JP",
     "annee": 1999,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -49217,7 +49198,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.van-goh-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "versus": {
@@ -49246,7 +49227,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 6,
     "tomes": "1-6",
@@ -49280,8 +49261,8 @@
     ],
     "requete": "bib.title all \"versus\" and bib.publisher any \"pika\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 6,
     "editeur": "Pika",
@@ -49292,17 +49273,15 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Versus",
     "couv": "https://www.manga-news.com/public/images/series/.Versus_1_pika_medium.webp",
-    "vf": 6,
+    "vf": 7,
     "vfStatut": "En cours",
-    "vo": 7,
+    "vo": 8,
     "voStatut": "En cours",
-    "vfDernier": 6,
-    "vfDernierDate": "2026-06-17",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 7,
+    "vfDernier": 7,
+    "vfDernierDate": "2026-12-02",
     "pays": "JP",
     "annee": 2022,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -49463,7 +49442,7 @@
     "auto": true,
     "score": 0.97
    },
-   "anilistVerifie": "2026-11-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 16,
     "tomes": "1-16",
@@ -49497,8 +49476,8 @@
     ],
     "requete": "bib.title all \"voie du tablier\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 16,
     "editeur": "Kana",
@@ -49518,7 +49497,7 @@
     "vfDernierDate": "2026-05-22",
     "pays": "JP",
     "annee": 2018,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -49607,7 +49586,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Voyage_d_ours-lune_renard_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "voyage-de-chihiro": {
@@ -49697,7 +49676,7 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Le-Voyage_de_Shuna_sabacane_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "voyages-de-gulliver": {
@@ -49716,17 +49695,17 @@
    },
    "couvEssai": "2026-11-25",
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.voyage-gulliver-manga-classqiue-nobi_medium.webp",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "liensVus": {}
   },
   "wakfu-la-grande-vague": {
    "anilist": null,
-   "anilistVerifie": "2026-10-23",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 3,
     "tomes": "1-3",
     "dateDernier": "2026-05",
-    "editeur": "Ankama",
+    "editeur": "Ankama éditions",
     "notices": 5,
     "autresEditeurs": [],
     "ark1": "ark:/12148/cb47516991k",
@@ -49755,8 +49734,8 @@
     ],
     "requete": "bib.title all \"wakfu la grande vague\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 3,
     "editeur": "Ankama Editions",
@@ -49774,7 +49753,7 @@
     "vfDernierDate": "2026-04-03",
     "pays": "FR",
     "annee": 2024,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -49916,14 +49895,14 @@
     ],
     "requete": "bib.title all \"whale star\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvFR": {
     "source": "Manga-News",
     "mn": "https://www.manga-news.com/index.php/serie/Whale-Star",
     "maj": "2026-11-25"
    },
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "anilist": {
     "id": 111489,
     "titre": "Whale Star: The Gyeongseong Mermaid",
@@ -49965,7 +49944,7 @@
     "vfProchain": 3,
     "pays": "KR",
     "annee": 2019,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
    "liensVus": {},
@@ -50086,7 +50065,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 24,
     "tomes": "1-24",
@@ -50122,8 +50101,8 @@
     ],
     "requete": "bib.title all \"wind breaker\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 22,
     "editeur": "Pika",
@@ -50134,17 +50113,17 @@
    "mangaNewsFiche": {
     "url": "https://www.manga-news.com/index.php/serie/Wind-Breaker",
     "couv": "https://www.manga-news.com/public/images/series/.Wind_breaker_1_pika_medium.webp",
-    "vf": 24,
+    "vf": 25,
     "vfStatut": "En cours",
-    "vo": 27,
+    "vo": 28,
     "voStatut": "En cours",
-    "vfDernier": 24,
-    "vfDernierDate": "2026-10-21",
-    "vfProchainDate": "2026-12-02",
-    "vfProchain": 25,
+    "vfDernier": 25,
+    "vfDernierDate": "2026-12-02",
+    "vfProchainDate": "2027-02-03",
+    "vfProchain": 26,
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
@@ -50202,10 +50181,10 @@
     "vfProchain": 15,
     "pays": "JP",
     "annee": 2021,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-11-16",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 13,
     "tomes": "1-13",
@@ -50245,14 +50224,14 @@
     "mn": "https://www.manga-news.com/index.php/serie/Witch-Watch",
     "maj": "2026-11-25"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.witch-watch-1-soleil_medium.webp",
    "couvVersion": 4
   },
   "xxe-siecle-en-manga": {
    "anilist": null,
-   "anilistVerifie": "2026-10-27",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 5,
     "tomes": "1-5",
@@ -50286,8 +50265,8 @@
     ],
     "requete": "bib.title all \"xxe siecle en manga\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
    "couvFR": {
@@ -50886,10 +50865,10 @@
     "vfDernierDate": "2026-10-21",
     "pays": "JP",
     "annee": 2009,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "anilistVerifie": "2026-10-23",
-   "verifie": "2026-11-25",
+   "verifie": "2026-12-07",
    "bnf": {
     "dernier": 47,
     "tomes": "1-47",
@@ -50929,7 +50908,7 @@
     "mn": "https://www.manga-news.com/index.php/serie/Yona-Princesse-de-lAube",
     "maj": "2026-11-25"
    },
-   "bnfVerifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
    "liensVus": {},
    "couvVersion": 4,
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.yona-princesse-de-l-aube_medium.webp"
@@ -50993,7 +50972,7 @@
     "auto": true,
     "score": 1.0
    },
-   "anilistVerifie": "2026-11-16",
+   "anilistVerifie": "2026-12-07",
    "bnf": {
     "dernier": 16,
     "tomes": "1-16",
@@ -51027,8 +51006,8 @@
     ],
     "requete": "bib.title all \"yotsuba\" and (bib.doctype=\"a\")"
    },
-   "bnfVerifie": "2026-11-25",
-   "verifie": "2026-11-25",
+   "bnfVerifie": "2026-12-07",
+   "verifie": "2026-12-07",
    "mangaNews": {
     "tomes": 16,
     "editeur": "Kurokawa",
@@ -51048,7 +51027,7 @@
     "vfDernierDate": "2025-10-09",
     "pays": "JP",
     "annee": 2003,
-    "verifie": "2026-11-25"
+    "verifie": "2026-12-07"
    },
    "couvEssai": "2026-11-25",
    "couvVersion": 4,
