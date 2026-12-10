@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T14:21:09Z",
+ "maj": "2026-12-10T14:39:14Z",
  "sources": "AniList (anilist.co) ; BnF, catalogue général (Licence Ouverte)",
  "series": {
   "10th-a-couper-le-souffle": {
@@ -9807,6 +9807,89 @@
    },
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.chateau_solitaire_dans_le_miroir_1_nobi_medium.webp",
    "liensVus": {}
+  },
+  "chats-du-louvre": {
+   "couvEssaiMN": "https://www.manga-news.com/public/images/series/.chat-du-louvre-futuropolis_medium.webp",
+   "couvVersion": 4,
+   "mangaNewsFiche": {
+    "url": "https://www.manga-news.com/index.php/serie/Chats-du-Louvre-les",
+    "couv": "https://www.manga-news.com/public/images/series/.chat-du-louvre-futuropolis_medium.webp",
+    "vf": 2,
+    "vfStatut": "Terminé",
+    "vo": 2,
+    "voStatut": "Terminé",
+    "vfDernierDate": "2025-06-04",
+    "pays": "JP",
+    "annee": 2016,
+    "verifie": "2026-12-10"
+   },
+   "couvFR": {
+    "source": "Manga-News",
+    "mn": "https://www.manga-news.com/index.php/serie/Chats-du-Louvre-les",
+    "maj": "2026-12-10"
+   },
+   "anilist": {
+    "id": 101320,
+    "titre": "Cats of the Louvre",
+    "titreVO": "Louvre no Neko",
+    "statut": "FINISHED",
+    "volumes": 2,
+    "format": "MANGA",
+    "pays": "JP",
+    "demographie": "Seinen",
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Supernatural"
+    ],
+    "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx101320-TPk8fValWong.png",
+    "imageGrande": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx101320-TPk8fValWong.png",
+    "auteurs": [
+     "Taiyou Matsumoto",
+     "Taiyo Matsumoto",
+     "Deron Bennett",
+     "DJ"
+    ],
+    "auto": true,
+    "score": 0.97
+   },
+   "verifie": "2026-12-10",
+   "bnfVerifie": "2026-12-10",
+   "liensVus": {},
+   "bnf": {
+    "dernier": 2,
+    "tomes": "1-2",
+    "dateDernier": "2018-04",
+    "editeur": "Louvre éditions",
+    "notices": 2,
+    "autresEditeurs": [],
+    "ark1": "ark:/12148/cb45395474d",
+    "isbn1": "9782754822770",
+    "candidatsCouv": [
+     {
+      "n": 1,
+      "ark": "ark:/12148/cb45395474d",
+      "isbn": "9782754822770"
+     },
+     {
+      "n": 2,
+      "ark": "ark:/12148/cb45479361h",
+      "isbn": "9782754824897"
+     }
+    ],
+    "requete": "bib.title all \"chats du louvre\" and (bib.doctype=\"a\")"
+   },
+   "couvEssai": "2026-12-10",
+   "anilistVerifie": "2026-12-10",
+   "mangaNews": {
+    "tomes": 2,
+    "editeur": "Futuropolis",
+    "url": "https://www.manga-news.com/index.php/serie/Chats-du-Louvre-les",
+    "date": "2026-08-04",
+    "couv": "https://www.manga-news.com/public/images/series/.chat-du-louvre-futuropolis_medium.webp",
+    "editeurDifferent": true
+   }
   },
   "chaventures-de-tai-et-mamie-sue": {
    "anilist": null,
@@ -25791,6 +25874,73 @@
    },
    "couvVersion": 4,
    "couvEssai": "2026-11-25"
+  },
+  "legendaires-saga": {
+   "couvEssaiMN": "https://www.manga-news.com/public/images/series/.legendaires-saga-1-delcourt_medium.webp",
+   "couvVersion": 4,
+   "mangaNewsFiche": {
+    "url": "https://www.manga-news.com/index.php/serie/Legendaires-les-Saga",
+    "couv": "https://www.manga-news.com/public/images/series/.legendaires-saga-1-delcourt_medium.webp",
+    "vf": 13,
+    "vfStatut": "En cours",
+    "vfDernier": 13,
+    "vfDernierDate": "2026-09-17",
+    "pays": "FR",
+    "annee": 2020,
+    "verifie": "2026-12-10"
+   },
+   "couvFR": {
+    "source": "Manga-News",
+    "mn": "https://www.manga-news.com/index.php/serie/Legendaires-les-Saga",
+    "maj": "2026-12-10"
+   },
+   "verifie": "2026-12-10",
+   "bnfVerifie": "2026-12-10",
+   "liensVus": {},
+   "bnf": {
+    "dernier": 11,
+    "tomes": "1-11",
+    "dateDernier": "2025-07",
+    "editeur": "Delcourt-Tonkam",
+    "notices": 11,
+    "autresEditeurs": [],
+    "ark1": "ark:/12148/cb46561298r",
+    "isbn1": "9782413016632",
+    "candidatsCouv": [
+     {
+      "n": 1,
+      "ark": "ark:/12148/cb46561298r",
+      "isbn": "9782413016632"
+     },
+     {
+      "n": 2,
+      "ark": "ark:/12148/cb466115485",
+      "isbn": "9782413016649"
+     },
+     {
+      "n": 3,
+      "ark": "ark:/12148/cb47117024h",
+      "isbn": "9782413016656"
+     },
+     {
+      "n": 4,
+      "ark": "ark:/12148/cb468291983",
+      "isbn": "9782413030133"
+     }
+    ],
+    "requete": "bib.title all \"legendaires saga\" and (bib.doctype=\"a\")"
+   },
+   "couvEssai": "2026-12-10",
+   "anilistVerifie": "2026-12-10",
+   "mangaNews": {
+    "tomes": 12,
+    "editeur": "Delcourt / Tonkam",
+    "url": "https://www.manga-news.com/index.php/serie/Legendaires-les-Saga",
+    "date": "2026-08-04",
+    "couv": "https://www.manga-news.com/public/images/series/.legendaires-saga-1-delcourt_medium.webp",
+    "titre": "Légendaires (les) - Saga",
+    "approche": true
+   }
   },
   "legende-de-hakutaku": {
    "couvVersion": 4,
@@ -44806,6 +44956,94 @@
    },
    "couvEssaiMN": "https://www.manga-news.com/public/images/series/.talli-1-ankama_medium.webp",
    "liensVus": {}
+  },
+  "tatari": {
+   "couvEssaiMN": "https://www.manga-news.com/public/images/series/.Tatari_-_Tome_01__-_Glenat_medium.webp",
+   "couvVersion": 4,
+   "mangaNewsFiche": {
+    "url": "https://www.manga-news.com/index.php/serie/Tatari",
+    "couv": "https://www.manga-news.com/public/images/series/.Tatari_-_Tome_01__-_Glenat_medium.webp",
+    "vf": 9,
+    "vfStatut": "Terminé",
+    "vo": 9,
+    "voStatut": "Terminé",
+    "vfDernier": 9,
+    "vfDernierDate": "2026-11-04",
+    "pays": "JP",
+    "annee": 2023,
+    "verifie": "2026-12-10"
+   },
+   "couvFR": {
+    "source": "Manga-News",
+    "mn": "https://www.manga-news.com/index.php/serie/Tatari",
+    "maj": "2026-12-10"
+   },
+   "anilist": {
+    "id": 163418,
+    "titre": "Tatari",
+    "titreVO": "Tatari",
+    "statut": "FINISHED",
+    "volumes": 9,
+    "format": "MANGA",
+    "pays": "JP",
+    "demographie": "Shonen",
+    "genres": [
+     "Adventure",
+     "Comedy"
+    ],
+    "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx163418-ANrrshU24AJd.jpg",
+    "imageGrande": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx163418-ANrrshU24AJd.jpg",
+    "auteurs": [
+     "Watari"
+    ],
+    "auto": true,
+    "score": 1.0
+   },
+   "verifie": "2026-12-10",
+   "bnfVerifie": "2026-12-10",
+   "liensVus": {},
+   "bnf": {
+    "dernier": 9,
+    "tomes": "1-9",
+    "dateDernier": "2026-11",
+    "editeur": "Glénat",
+    "notices": 9,
+    "autresEditeurs": [],
+    "ark1": "ark:/12148/cb47648350m",
+    "isbn1": "9782344064665",
+    "candidatsCouv": [
+     {
+      "n": 1,
+      "ark": "ark:/12148/cb47648350m",
+      "isbn": "9782344064665"
+     },
+     {
+      "n": 2,
+      "ark": "ark:/12148/cb47699596r",
+      "isbn": "9782344067734"
+     },
+     {
+      "n": 3,
+      "ark": "ark:/12148/cb48552170d",
+      "isbn": "9782344067758"
+     },
+     {
+      "n": 4,
+      "ark": "ark:/12148/cb48659228r",
+      "isbn": "9782344067765"
+     }
+    ],
+    "requete": "bib.title all \"tatari\" and (bib.doctype=\"a\")"
+   },
+   "couvEssai": "2026-12-10",
+   "anilistVerifie": "2026-12-10",
+   "mangaNews": {
+    "tomes": 7,
+    "editeur": "Glénat",
+    "url": "https://www.manga-news.com/index.php/serie/Tatari",
+    "date": "2026-08-04",
+    "couv": "https://www.manga-news.com/public/images/series/.Tatari_-_Tome_01__-_Glenat_medium.webp"
+   }
   },
   "team-phoenix": {
    "anilist": {
