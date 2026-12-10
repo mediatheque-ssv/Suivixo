@@ -1130,7 +1130,8 @@ function controles() {
   const sansExemplaire = etat.vues.filter((v) => v.presence === "aucune");
   // nouvelles séries : celles du dernier import d'abord (elles seules comptent dans le chiffre de l'onglet)
   const dernierImport = etat.fonds.import?.date || null;
-  const aVoir = etat.vues.filter((v) => (v.s.ajout || v.s.nouvelle) && !v.s.vu);
+  // dans le réseau, seulement celles qui ont un exemplaire dans ma médiathèque : les autres ne sont pas à moi
+  const aVoir = (COL.reseau ? mes : etat.vues).filter((v) => (v.s.ajout || v.s.nouvelle) && !v.s.vu);
   const estDuDernier = (v) => !v.s.ajout || !dernierImport || v.s.ajout >= dernierImport;
   const nouvelles = aVoir.filter(estDuDernier);
   const anciennesNouvelles = aVoir.filter((v) => !estDuDernier(v));
@@ -1140,7 +1141,7 @@ function controles() {
   // dans la fiche de la série (« Titres sans numéro dans Orphée »).
   const numerotee = (id, b) => (etat.fonds.series?.[id]?.tomes?.[b] || []).length > 0
     || ((etat.enrich.series?.[id]?.bnf?.dernier || 0) >= 2 && etat.enrich.series[id].bnf.accordIsbn !== false);
-  const anomalies = (etat.fonds.anomalies || []).filter((a) => numerotee(a.serie, a.bib));
+  const anomalies = (etat.fonds.anomalies || []).filter((a) => a.bib === bib && numerotee(a.serie, a.bib));
   const aRelier = !COL.mangas ? [] : mes.filter((v) => !v.s.liens?.anilist && (!v.enr?.anilist || v.enr.anilist.auteurDifferent || v.enr.anilist.auto && (v.enr.anilist.score ?? 1) < 0.9) && v.s.genre !== "Comics" && v.s.type !== "One shot");
   // les titres uniques (romans isolés…) n'y figurent pas : surtout utile pour les séries
   const incomplet = mes.filter((v) => v.s.type !== "One shot" && (!v.genre || !v.s.public));
@@ -1176,8 +1177,8 @@ function rendreControles() {
       `Tous les tomes notés en commande sont maintenant à ${h(bib)}.`, true),
     bloc(`Nouvelles séries${c.dernierImport ? ` de l'import du ${dateFr(c.dernierImport)}` : ""}`, c.nouvelles.map((v) => li(v.s.id, v.s.titre, `Ajoutée par l'import${v.s.ajout ? ` du ${dateFr(v.s.ajout)}` : ""}`,
       `<button class="btn" data-action="vu" data-id="${h(v.s.id)}">C'est bon</button>`)),
-      `Apparues dans Orphée depuis l'import précédent (y compris les titres uniques). Vérifie le titre et complète le genre. Si c'est une série déjà connue sous un autre nom, rattache-la depuis sa fiche.${c.nouvelles.length > 3 ? ` <button class="btn" data-action="tout-vu" data-quand="dernier">Tout marquer comme bon</button>` : ""}`, true),
-    bloc("Exemplaires sans numéro dans une série numérotée", c.anomalies.map((a) => li(a.serie, a.titre, `${a.album && a.album !== a.titre ? `« ${a.album} », ` : ""}${court(a.bib)}, cote ${a.cote || "?"}`)),
+      `Apparues dans Orphée depuis l'import précédent (y compris les titres uniques)${COL.reseau ? `, avec un exemplaire à ${h(bib)}` : ""}. Vérifie le titre et complète le genre. Si c'est une série déjà connue sous un autre nom, rattache-la depuis sa fiche.${c.nouvelles.length > 3 ? ` <button class="btn" data-action="tout-vu" data-quand="dernier">Tout marquer comme bon</button>` : ""}`, true),
+    bloc(`Exemplaires de ${h(bib)} sans numéro dans une série numérotée`, c.anomalies.map((a) => li(a.serie, a.titre, `${a.album && a.album !== a.titre ? `« ${a.album} », ` : ""}cote ${a.cote || "?"}`)),
       "Ces séries sont numérotées (dans Orphée ou à la BnF), mais le champ tome de ces exemplaires est vide dans Orphée : ils ne sont pas comptés. Remplis-le dans Orphée si c'est un oubli. Les titres des séries qui ne sont jamais numérotées sont normaux : ils figurent dans la fiche de leur série."),
     bloc(`Séries de ${h(bib)} à relier à AniList`, c.aRelier.map((v) => li(v.s.id, v.s.titre, v.enr?.anilist ? `Proposition : ${v.enr.anilist.titre}${v.enr.anilist.auteurDifferent ? ", mais l'auteur ne correspond pas" : ""}` : "")),
       "Sans ce lien, Suivixo ne sait pas où en est la série au Japon. Ouvre la fiche, cherche la série sur anilist.co et colle son adresse dans « Modifier la série »."),
@@ -1193,7 +1194,7 @@ function rendreControles() {
         </select>
         <button class="btn btn-alerte" data-action="supprimer" data-id="${h(v.s.id)}">Supprimer</button>`);
     }), "Séries de l'ancien Excel qu'aucune médiathèque n'a. Relie-les à la bonne série si elles ont été renommées dans Orphée, sinon supprime-les."),
-    bloc("Nouvelles séries des imports précédents, pas encore vues", c.anciennesNouvelles.map((v) => li(v.s.id, v.s.titre, `Ajoutée par l'import du ${dateFr(v.s.ajout)}`,
+    bloc(`Nouvelles séries des imports précédents${COL.reseau ? ` à ${h(bib)}` : ""}, pas encore vues`, c.anciennesNouvelles.map((v) => li(v.s.id, v.s.titre, `Ajoutée par l'import du ${dateFr(v.s.ajout)}`,
       `<button class="btn" data-action="vu" data-id="${h(v.s.id)}">C'est bon</button>`)),
       `Elles ne comptent plus dans le chiffre de l'onglet.${c.anciennesNouvelles.length > 3 ? ` <button class="btn" data-action="tout-vu" data-quand="anciennes">Tout marquer comme bon</button>` : ""}`),
     bloc(`Séries de ${h(bib)} sans genre${c.incomplet.some((v) => !v.s.public) ? " ou sans public" : ""}`, c.incomplet.map((v) => li(v.s.id, v.s.titre, `${[!v.genre && "genre", !v.s.public && "public"].filter(Boolean).join(" et ")} à compléter`)),
