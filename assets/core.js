@@ -361,7 +361,12 @@ export function construireFonds(exemplaires, series, meta = {}) {
     const cible = id ? parSerie.get(id) : null;
     if (cible && ex.sansSerie && cible.type !== "One shot") {
       const n = numerosDe(cible).get(cleTitre(ex.album || ex.titreBrut));
-      Object.assign(tome, n ? { type: "num", nums: [n] } : { type: "inconnu", nums: [] });
+      // sinon le numéro de la cote, quand il est sûr : titre rangé sous plusieurs numéros (« EKEKO »,
+      // M EKE 1, 2, 3 : sans ça, ses tomes disparaissaient dès l'import suivant) ou marqué « T »
+      // (« MA ASS T20 », « BDE FUJ T.13 »)
+      const cote = ex.cote || "";
+      const nc = seriesSansNom.has(cleTitre(ex.titreBrut)) || /\bT\.?\s*\d{1,3}\b/i.test(cote) ? numeroDansCote(cote) : null;
+      Object.assign(tome, n ? { type: "num", nums: [n] } : nc && nc <= 200 ? { type: "num", nums: [nc], deduit: true } : { type: "inconnu", nums: [] });
     }
     if (!id) {
       const titre = titreNaturel(ex.titreBrut.split("\n")[0]);

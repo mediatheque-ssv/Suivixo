@@ -182,6 +182,16 @@ t("œuvres sans série dans Orphée (colonne A vide)", () => {
   assert.deepEqual(r.fonds.series[nouv["Errances d'Emanon"].id].tomes, { "Servon-sur-Vilaine": [1] });
   assert.equal(nouv["EKEKO"].type, "Série");
   assert.equal(r.fonds.anomalies.length, 0);
+  // import suivant : la série EKEKO existe déjà, ses numéros de cote comptent toujours
+  const r2 = C.construireFonds(exemplaires, [{ id: "zozo-zombie", titre: "Zozo zombie" }, { id: "ekeko", titre: "EKEKO", type: "Série" }]);
+  assert.deepEqual(r2.fonds.series.ekeko.tomes, { "Servon-sur-Vilaine": [1, 3] });
+  assert.equal(r2.fonds.anomalies.length, 0);
+  // un tome catalogué sans série, mais « T » dans la cote (« MA ASS T20 », « BDE FUJ T.13 ») : son numéro
+  const seul = C.lireExportOrphee([titre(null, "Tome :", "Assassination classroom"), ex("Domloup", "MA  ASS  T20", 2),
+    titre(null, "Tome :", "Les quatre frères Yuzuki"), ex("Ossé", "BDE FUJ T.13", 1)]).exemplaires;
+  const r3 = C.construireFonds(seul, [{ id: "ac", titre: "Assassination classroom", type: "Série" }, { id: "y", titre: "Les quatre frères Yuzuki", type: "Série" }]);
+  assert.deepEqual(r3.fonds.series.ac.tomes, { "Domloup": [20] });
+  assert.deepEqual(r3.fonds.series.y.tomes, { "Ossé": [13] });
 });
 t("BD et romans : état présumé, titres sans numéro, genre d'Orphée", () => {
   const s = { titre: "X" };

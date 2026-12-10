@@ -1174,11 +1174,13 @@
      11,
      12,
      13,
+     14,
      15,
      16,
      17,
      18,
-     19
+     19,
+     20
     ]
    },
    "retires": [
@@ -1189,11 +1191,6 @@
      "cote": "MA  ASS"
     }
    ],
-   "sansNumero": {
-    "Domloup": [
-     "Assassination classroom"
-    ]
-   },
    "exemplaires": {
     "Servon-sur-Vilaine": [
      {
@@ -1319,12 +1316,12 @@
       "k": "MA ASS"
      },
      {
-      "t": "Assassination classroom",
+      "t": 20,
       "c": "135411000070160",
       "k": "MA  ASS  T20"
      },
      {
-      "t": "Assassination classroom",
+      "t": 14,
       "c": "03598020052320",
       "k": "MA  ASS T14"
      }
@@ -33206,12 +33203,8 @@
      9,
      10,
      11,
-     12
-    ]
-   },
-   "sansNumero": {
-    "Ossé": [
-     "Les quatre frères Yuzuki"
+     12,
+     13
     ]
    },
    "exemplaires": {
@@ -33299,7 +33292,7 @@
       "k": "BDE ITO T.12"
      },
      {
-      "t": "Les quatre frères Yuzuki",
+      "t": 13,
       "c": "33541300101841",
       "k": "BDE FUJ T.13"
      }
@@ -39015,26 +39008,27 @@
    "titreOrphee": "EKEKO",
    "editeur": "Studio Salamao",
    "auteur": "Dilukeba Jason",
-   "tomes": {},
-   "sansNumero": {
+   "tomes": {
     "Servon-sur-Vilaine": [
-     "EKEKO"
+     1,
+     2,
+     3
     ]
    },
    "exemplaires": {
     "Servon-sur-Vilaine": [
      {
-      "t": "EKEKO",
+      "t": 3,
       "c": "30327000297060",
       "k": "M EKE 3"
      },
      {
-      "t": "EKEKO",
+      "t": 2,
       "c": "30327000295270",
       "k": "M EKE 2"
      },
      {
-      "t": "EKEKO",
+      "t": 1,
       "c": "30327000295262",
       "k": "M EKE 1"
      }
@@ -39854,24 +39848,6 @@
   },
   {
    "type": "tome-inconnu",
-   "serie": "assassination-classroom",
-   "titre": "Assassination classroom",
-   "album": "Assassination classroom",
-   "bib": "Domloup",
-   "cote": "MA  ASS  T20",
-   "brut": "Tome :"
-  },
-  {
-   "type": "tome-inconnu",
-   "serie": "assassination-classroom",
-   "titre": "Assassination classroom",
-   "album": "Assassination classroom",
-   "bib": "Domloup",
-   "cote": "MA  ASS T14",
-   "brut": "Tome :"
-  },
-  {
-   "type": "tome-inconnu",
    "serie": "chefs-d-oeuvre-de-lovecraft",
    "titre": "Les chefs-d'oeuvre de Lovecraft",
    "album": "Celui qui hantait les ténèbres",
@@ -39958,42 +39934,6 @@
    "album": "Mon voyage autour du monde",
    "bib": "Chateaugiron",
    "cote": "BDE SUK",
-   "brut": "Tome :"
-  },
-  {
-   "type": "tome-inconnu",
-   "serie": "quatre-freres-yuzuki",
-   "titre": "Les quatre frères Yuzuki",
-   "album": "Les quatre frères Yuzuki",
-   "bib": "Ossé",
-   "cote": "BDE FUJ T.13",
-   "brut": "Tome :"
-  },
-  {
-   "type": "tome-inconnu",
-   "serie": "ekeko",
-   "titre": "EKEKO",
-   "album": "EKEKO",
-   "bib": "Servon-sur-Vilaine",
-   "cote": "M EKE 3",
-   "brut": "Tome :"
-  },
-  {
-   "type": "tome-inconnu",
-   "serie": "ekeko",
-   "titre": "EKEKO",
-   "album": "EKEKO",
-   "bib": "Servon-sur-Vilaine",
-   "cote": "M EKE 2",
-   "brut": "Tome :"
-  },
-  {
-   "type": "tome-inconnu",
-   "serie": "ekeko",
-   "titre": "EKEKO",
-   "album": "EKEKO",
-   "bib": "Servon-sur-Vilaine",
-   "cote": "M EKE 1",
    "brut": "Tome :"
   }
  ],
