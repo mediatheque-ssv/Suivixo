@@ -1,6 +1,6 @@
 {
  "version": 1,
- "publie": "2026-11-14T15:09:57.101Z",
+ "publie": "2026-12-10T14:38:33.489Z",
  "series": [
   {
    "id": "cooking-karine",
@@ -5354,6 +5354,13 @@
    "ajout": "2026-10-23"
   },
   {
+   "id": "chats-du-louvre",
+   "titre": "Les chats du Louvre",
+   "public": "Adulte",
+   "type": "Série",
+   "ajout": "2026-12-10"
+  },
+  {
    "id": "chaventures-de-tai-mamie-sue",
    "titre": "Les Chaventures de Tai & Mamie Sue",
    "genre": "Josei",
@@ -5500,6 +5507,13 @@
    "public": "Jeunesse",
    "type": "Série",
    "ajout": "2026-10-23"
+  },
+  {
+   "id": "legendaires-saga",
+   "titre": "Les Légendaires Saga",
+   "public": "Jeunesse",
+   "type": "Série",
+   "ajout": "2026-12-10"
   },
   {
    "id": "miserables",
@@ -8738,6 +8752,13 @@
    "titre": "Talli, fille de la lune",
    "public": "Ado",
    "type": "Série"
+  },
+  {
+   "id": "tatari",
+   "titre": "Tatari",
+   "public": "Jeunesse",
+   "type": "Série",
+   "ajout": "2026-12-10"
   },
   {
    "id": "team-phoenix",
