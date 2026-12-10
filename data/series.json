@@ -1,6 +1,6 @@
 {
  "version": 1,
- "publie": "2026-12-10T14:38:33.489Z",
+ "publie": "2026-12-10T16:38:20.315Z",
  "series": [
   {
    "id": "cooking-karine",
@@ -5513,7 +5513,8 @@
    "titre": "Les Légendaires Saga",
    "public": "Jeunesse",
    "type": "Série",
-   "ajout": "2026-12-10"
+   "ajout": "2026-12-10",
+   "vu": true
   },
   {
    "id": "miserables",
